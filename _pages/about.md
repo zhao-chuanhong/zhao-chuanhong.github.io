@@ -1,4 +1,3 @@
-
 ---
 layout: about
 title: Home
@@ -38,3 +37,4 @@ Through **雷暴圈 (Thunderstorm Circle)**, I participate in communicating rese
 ## Academic Activities
 
 More information about my publications, research projects, teaching activities, and academic experience will be added to this website.
+---
