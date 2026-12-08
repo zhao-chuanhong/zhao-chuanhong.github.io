@@ -19,7 +19,9 @@ latest_posts:
 
 Welcome to my academic homepage.
 
-I study the interactions among thunderstorm dynamics, cloud microphysics, and electrical processes using polarimetric radar and lightning observations. My interests include ZDR/KDP columns, rapid-update phased-array radar, minute-scale rainfall variability, and ice-particle orientation and scattering.
+My research interests are in atmospheric physics, with a particular focus on thunderstorm electricity, cloud physics, and precipitation processes.
+
+I am interested in understanding the physical processes governing thunderstorm development, electrical charge separation, and the evolution of charge structures within convective clouds.
 
 ## Research Interests
 
@@ -31,7 +33,7 @@ I study the interactions among thunderstorm dynamics, cloud microphysics, and el
 
 I am also interested in atmospheric science education and scientific communication.
 
-Through **雷暴圈 (Thunderstorm Science)**, I participate in communicating research advances in thunderstorm electricity and atmospheric physics, while exploring new approaches to student learning and research training.
+Through **雷暴圈 (Thunderstorm Circle)**, I participate in communicating research advances in thunderstorm electricity and atmospheric physics, while exploring new approaches to student learning and research training.
 
 ## Academic Activities
 
