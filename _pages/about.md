@@ -429,6 +429,141 @@ permalink: /
     min-height: 280px;
   }
 }
+  
+/* About Me — Editorial layout */
+
+.home-about {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: start;
+  margin: 90px 0 100px;
+}
+
+.home-about-left {
+  position: relative;
+}
+
+.home-about-eyebrow {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.home-about-title {
+  color: #102F4D;
+  font-size: clamp(32px, 3.5vw, 43px);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 25px;
+}
+
+.home-about-line {
+  width: 52px;
+  height: 3px;
+  background: #28A9D2;
+  margin-bottom: 28px;
+}
+
+.home-about-intro {
+  color: #40546A;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.home-about-intro p {
+  margin-bottom: 18px;
+}
+
+.home-about-right {
+  padding-top: 48px;
+}
+
+.home-about-focus-label {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 20px;
+}
+
+.home-about-focus {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-top: 1px solid #DCE7EF;
+}
+
+.home-about-focus-item {
+  padding: 22px 16px 22px 0;
+  border-bottom: 1px solid #DCE7EF;
+}
+
+.home-about-focus-number {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.home-about-focus-item h3 {
+  color: #123B60;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 0 0 9px;
+}
+
+.home-about-focus-item p {
+  color: #65788A;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.home-about-method {
+  margin-top: 28px;
+  padding: 22px 25px;
+  background: #F3F8FB;
+  border-left: 3px solid #28A9D2;
+}
+
+.home-about-method-label {
+  color: #1683B8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 9px;
+}
+
+.home-about-method p {
+  color: #40546A;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .home-about {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 60px 0;
+  }
+
+  .home-about-right {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-about-focus {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 
 <!-- HERO -->
