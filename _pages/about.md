@@ -340,6 +340,46 @@ permalink: /
     margin: 42px 0;
   }
 }
+  /* Dark academic navigation */
+
+.navbar {
+  background-color: #071729 !important;
+  border-bottom: 1px solid rgba(125, 211, 252, 0.18) !important;
+  box-shadow: none !important;
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-nav .nav-link {
+  color: #D7E8F2 !important;
+  transition: color 0.2s ease;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+  color: #70D8F5 !important;
+}
+
+.navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.navbar .dropdown-menu {
+  background-color: #102C46;
+  border: 1px solid rgba(125, 211, 252, 0.2);
+}
+
+.navbar .dropdown-item {
+  color: #D7E8F2;
+}
+
+.navbar .dropdown-item:hover {
+  color: #70D8F5;
+  background-color: #183D5B;
+}
 /* Full-width editorial hero */
 
 .post-title {
