@@ -434,15 +434,16 @@
 
 .home-about {
   position: relative;
-  left: calc((100vw - 100%) / -2 + 6vw);
-  width: 88vw;
-  max-width: 1600px;
+  left: calc((100vw - 100%) / -2);
+  width: 100vw;
+  max-width: none;
   margin: 110px 0 130px;
-  padding: 0;
+  padding: 0 clamp(45px, 7vw, 115px);
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: clamp(55px, 6vw, 100px);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(55px, 7vw, 110px);
   align-items: start;
+  box-sizing: border-box;
 }
 
 
