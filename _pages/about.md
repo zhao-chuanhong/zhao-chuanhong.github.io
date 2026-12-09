@@ -433,15 +433,13 @@ permalink: /
 /* About Me — Editorial layout */
 
 .home-about {
-  position: relative;
-  left: calc((100vw - 100%) / -2);
-  width: 100vw;
+  width: calc(100% + 240px);
   max-width: none;
-  margin: 110px 0 130px;
-  padding: 0 clamp(45px, 7vw, 115px);
+  margin: 110px 0 130px -120px;
+  padding: 0 60px;
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: clamp(55px, 7vw, 110px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 85px;
   align-items: start;
   box-sizing: border-box;
 }
