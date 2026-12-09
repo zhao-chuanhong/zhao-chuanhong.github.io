@@ -340,7 +340,6 @@ permalink: /
     margin: 42px 0;
   }
 }
-</style>
 /* Full-width editorial hero */
 
 .post-title {
@@ -390,6 +389,8 @@ permalink: /
     min-height: 280px;
   }
 }
+</style>
+
 <!-- HERO -->
 
 <div class="home-hero">
