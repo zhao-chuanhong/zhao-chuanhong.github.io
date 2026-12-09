@@ -558,11 +558,148 @@ permalink: /
   }
 }
 
-@media (max-width: 480px) {
+
+/* About Me — Wide Editorial Layout */
+
+.home-about {
+  width: 100%;
+  max-width: 1440px;
+  margin: 110px auto 130px;
+  padding: 0 clamp(30px, 5vw, 80px);
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(65px, 8vw, 125px);
+  align-items: start;
+}
+
+.home-about-left {
+  position: relative;
+}
+
+.home-about-eyebrow {
+  color: #1683B8;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  margin-bottom: 25px;
+}
+
+.home-about-title {
+  color: #102F4D;
+  font-size: clamp(40px, 4.2vw, 58px);
+  font-weight: 700;
+  line-height: 1.14;
+  margin: 0 0 30px;
+}
+
+.home-about-line {
+  width: 65px;
+  height: 3px;
+  background: #28A9D2;
+  margin-bottom: 35px;
+}
+
+.home-about-intro {
+  color: #40546A;
+  font-size: 16px;
+  line-height: 2.05;
+}
+
+.home-about-intro p {
+  margin-bottom: 22px;
+}
+
+.home-about-right {
+  padding-top: 65px;
+}
+
+.home-about-focus-label {
+  color: #1683B8;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.home-about-focus {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 35px;
+  border-top: 1px solid #DCE7EF;
+}
+
+.home-about-focus-item {
+  padding: 27px 5px 27px 0;
+  border-bottom: 1px solid #DCE7EF;
+}
+
+.home-about-focus-number {
+  color: #1683B8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 13px;
+}
+
+.home-about-focus-item h3 {
+  color: #123B60;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 0 0 12px;
+}
+
+.home-about-focus-item p {
+  color: #65788A;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.home-about-method {
+  margin-top: 32px;
+  padding: 25px 28px;
+  background: #F3F8FB;
+  border-left: 3px solid #28A9D2;
+}
+
+.home-about-method-label {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.home-about-method p {
+  color: #40546A;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .home-about {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin: 75px auto;
+  }
+
+  .home-about-right {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .home-about {
+    padding: 0 22px;
+  }
+
   .home-about-focus {
     grid-template-columns: 1fr;
   }
 }
+
 
 </style>
 
