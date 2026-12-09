@@ -135,7 +135,202 @@ permalink: /
   color: #FFFFFF;
   text-decoration: underline;
 }
+/* Editorial Hero */
 
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 35px;
+  min-height: 470px;
+  padding: 65px 55px;
+  margin: 12px 0 65px;
+  border-radius: 4px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 78% 48%, rgba(30, 120, 160, 0.32), transparent 48%),
+    linear-gradient(120deg, #071729, #102F4D 65%, #0B253D);
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.home-hero-kicker {
+  color: #78D7F5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 28px;
+}
+
+.home-hero h1 {
+  color: #fff !important;
+  font-size: clamp(36px, 5vw, 54px);
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+
+.home-hero-name-cn {
+  color: #B8D9EA;
+  font-size: 0.62em;
+  font-weight: 400;
+}
+
+.home-hero-role {
+  color: #A9DDF1;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.home-hero-affiliation {
+  color: #D1E2EC;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.home-hero-divider {
+  width: 55px;
+  height: 2px;
+  background: #46C5EA;
+  margin: 28px 0;
+}
+
+.home-hero-focus-label {
+  color: #78D7F5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.home-hero-focus {
+  color: #E5F2F8;
+  font-size: 14px;
+  line-height: 2;
+  margin-top: 10px;
+}
+
+.home-hero-links {
+  color: #C4D9E6;
+  font-size: 13px;
+  line-height: 2.2;
+  margin-top: 20px;
+}
+
+.home-hero-links a {
+  color: #83D8F5;
+  text-decoration: none;
+}
+
+.home-hero-visual {
+  position: relative;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-radar {
+  position: relative;
+  width: min(310px, 100%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid rgba(117, 211, 244, 0.45);
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 38px,
+    rgba(117, 211, 244, 0.16) 39px,
+    transparent 40px
+  );
+  box-shadow: 0 0 65px rgba(43, 164, 210, 0.12);
+}
+
+.home-radar:before,
+.home-radar:after {
+  content: "";
+  position: absolute;
+  background: rgba(117, 211, 244, 0.25);
+}
+
+.home-radar:before {
+  width: 1px;
+  height: 100%;
+  left: 50%;
+}
+
+.home-radar:after {
+  height: 1px;
+  width: 100%;
+  top: 50%;
+}
+
+.home-radar-center {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #8DE8FF;
+  box-shadow: 0 0 20px #56D8FF;
+}
+
+.home-radar-point {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #FFD68A;
+  box-shadow: 0 0 14px rgba(255, 214, 138, 0.8);
+}
+
+.home-radar-point.one {
+  top: 26%;
+  left: 66%;
+}
+
+.home-radar-point.two {
+  top: 63%;
+  left: 27%;
+}
+
+.home-radar-point.three {
+  top: 73%;
+  left: 68%;
+}
+
+.home-radar-caption {
+  position: absolute;
+  bottom: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #8DBDD2;
+  font-size: 10px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    padding: 42px 25px;
+    gap: 10px;
+  }
+
+  .home-hero-visual {
+    min-height: 260px;
+  }
+
+  .home-radar {
+    width: 230px;
+  }
+}
 @media (max-width: 650px) {
   .home-card-grid {
     grid-template-columns: 1fr;
@@ -149,38 +344,61 @@ permalink: /
 
 <!-- HERO -->
 
-<div style="background: linear-gradient(120deg, #091B32 0%, #123B60 58%, #176080 100%); padding: 58px 42px; border-radius: 14px; margin: 12px 0 48px; color: white;">
+<div class="home-hero">
 
-  <div style="font-size: 12px; letter-spacing: 3px; color: #7DD3FC; font-weight: 700; margin-bottom: 24px;">
-    ACADEMIC HOMEPAGE
+  <div class="home-hero-content">
+
+    <div class="home-hero-kicker">
+      ATMOSPHERIC SCIENCE · RESEARCH
+    </div>
+
+    <h1>
+      Chuanhong Zhao
+      <span class="home-hero-name-cn">赵川鸿</span>
+    </h1>
+
+    <div class="home-hero-role">
+      Associate Professor
+    </div>
+
+    <div class="home-hero-affiliation">
+      School of Atmospheric Sciences<br>
+      Chengdu University of Information Technology, China
+    </div>
+
+    <div class="home-hero-divider"></div>
+
+    <div class="home-hero-focus-label">
+      RESEARCH FOCUS
+    </div>
+
+    <div class="home-hero-focus">
+      Thunderstorm Electricity<br>
+      Cloud Microphysics<br>
+      Radar Meteorology
+    </div>
+
+    <div class="home-hero-links">
+      Email: <a href="mailto:zch@cuit.edu.cn">zch@cuit.edu.cn</a><br>
+      ORCID:
+      <a href="https://orcid.org/0000-0001-6307-8647"
+         target="_blank" rel="noopener">
+        0000-0001-6307-8647
+      </a>
+    </div>
+
   </div>
 
-<h1 style="font-size: clamp(32px, 5vw, 48px); font-weight: 700; color: #FFFFFF !important; margin: 0 0 13px; line-height: 1.3;">
-    Chuanhong Zhao <span style="font-size: 1em !important; font-weight: 700 !important; color: #FFFFFF !important;">| 赵川鸿</span>
-</h1>
-
-  <h2 style="font-size: 21px; font-weight: 400; color: #BAE6FD; margin: 0 0 15px;">
-    Associate Professor
-  </h2>
-
-  <p style="font-size: 15px; line-height: 1.8; color: #E0F2FE; margin-bottom: 22px;">
-    School of Atmospheric Sciences<br>
-    Chengdu University of Information Technology, China
-  </p>
-
-  <div style="height: 1px; background: rgba(255,255,255,0.25); margin: 25px 0;"></div>
-
-  <div style="font-size: 12px; letter-spacing: 2px; color: #7DD3FC; font-weight: 700;">
-    RESEARCH FOCUS
-  </div>
-
-  <p style="font-size: 16px; line-height: 1.9; color: white; margin: 12px 0 22px;">
-    Thunderstorm Dynamics · Cloud Microphysics · Atmospheric Electricity · Radar Remote Sensing
-  </p>
-
-  <div class="home-links" style="font-size: 14px; line-height: 2.2; color: #E0F2FE;">
-    Email: <a href="mailto:zch@cuit.edu.cn">zch@cuit.edu.cn</a><br>
-    ORCID: <a href="https://orcid.org/0000-0001-6307-8647" target="_blank" rel="noopener">0000-0001-6307-8647</a>
+  <div class="home-hero-visual">
+    <div class="home-radar">
+      <div class="home-radar-center"></div>
+      <div class="home-radar-point one"></div>
+      <div class="home-radar-point two"></div>
+      <div class="home-radar-point three"></div>
+      <div class="home-radar-caption">
+        ATMOSPHERIC OBSERVATION
+      </div>
+    </div>
   </div>
 
 </div>
