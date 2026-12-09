@@ -11,22 +11,32 @@ permalink: /
   </div>
 
   <h1 style="font-size: clamp(36px, 6vw, 54px); font-weight: 700; color: white; margin-bottom: 12px;">
-    Chuanhong Zhao
+    Chuanhong Zhao | 赵川鸿
   </h1>
 
   <h2 style="font-size: 22px; font-weight: 400; color: #BAE6FD; margin-top: 0;">
-    Atmospheric Physics
+    Associate Professor
   </h2>
 
-  <p style="font-size: 16px; line-height: 1.9; color: #E0F2FE; max-width: 680px;">
-    Thunderstorm Electricity · Cloud and Precipitation Physics · Atmospheric Observations
+  <p style="font-size: 16px; line-height: 1.8; color: #E0F2FE;">
+    School of Atmospheric Sciences<br>
+    Chengdu University of Information Technology, China
   </p>
 
   <div style="height: 1px; background: rgba(255,255,255,0.25); margin: 28px 0;"></div>
 
-  <p style="font-size: 17px; line-height: 1.9; color: white; max-width: 720px; margin-bottom: 0;">
-    Exploring the physical processes of thunderstorms, electrical charge structures, and cloud microphysics.
+  <p style="font-size: 13px; letter-spacing: 2px; color: #7DD3FC;">
+    RESEARCH FOCUS
   </p>
+
+  <p style="font-size: 17px; line-height: 1.9; color: white;">
+    Thunderstorm dynamics · Cloud microphysics · Atmospheric electricity · Radar remote sensing
+  </p>
+
+  <div style="margin-top: 28px; font-size: 14px; line-height: 2.1; color: #E0F2FE;">
+    Email: <a href="mailto:zch@cuit.edu.cn" style="color: #7DD3FC;">zch@cuit.edu.cn</a><br>
+    ORCID: <a href="https://orcid.org/0000-0001-6307-8647" target="_blank" style="color: #7DD3FC;">0000-0001-6307-8647</a>
+  </div>
 
 </div>
 
