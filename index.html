@@ -433,12 +433,16 @@
 /* About Me — Editorial layout */
 
 .home-about {
+  width: calc(100% + 160px);
+  max-width: none;
+  margin: 110px 0 130px -80px;
+  padding: 0 35px;
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 65px;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(55px, 6vw, 100px);
   align-items: start;
-  margin: 90px 0 100px;
 }
+
 
 .home-about-left {
   position: relative;
