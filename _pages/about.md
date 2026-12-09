@@ -155,9 +155,9 @@ permalink: /
     ACADEMIC HOMEPAGE
   </div>
 
-  <h1 style="font-size: clamp(32px, 5vw, 48px); font-weight: 700; color: white; margin: 0 0 13px;">
-    Chuanhong Zhao <span style="font-size: 0.65em; font-weight: 400;">| 赵川鸿</span>
-  </h1>
+<h1 style="font-size: clamp(32px, 5vw, 48px); font-weight: 700; color: #FFFFFF !important; margin: 0 0 13px; line-height: 1.3;">
+    Chuanhong Zhao <span style="font-size: 1em !important; font-weight: 700 !important; color: #FFFFFF !important;">| 赵川鸿</span>
+</h1>
 
   <h2 style="font-size: 21px; font-weight: 400; color: #BAE6FD; margin: 0 0 15px;">
     Associate Professor
