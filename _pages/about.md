@@ -49,10 +49,28 @@ A central focus of my work is interpreting differential reflectivity (ZDR) and s
 
 I received my Ph.D. in Atmospheric Science from Fudan University in June 2022 and have undertaken postdoctoral research at Fudan University and the University of Helsinki. My research in Helsinki extends to ice-particle scattering and orientation using cloud radar observations and electromagnetic scattering simulations.
 
+
 I welcome collaboration on radar meteorology, thunderstorm microphysics and electrification, and observations of rapidly evolving precipitation.
 
+## Research Interests
 
-</div>
+### 1. Thunderstorm Dynamics and Electrification
+
+Thunderstorm development and evolution, electrical charge structures, lightning activity, and the interactions between storm dynamics and electrical processes.
+
+### 2. Cloud Microphysics and Precipitation
+
+Mixed-phase microphysics, minute-scale rainfall variability, precipitation formation, and the microphysical processes governing rapidly evolving convective precipitation.
+
+### 3. Polarimetric Radar Meteorology
+
+Differential reflectivity (ZDR) and specific differential phase (KDP) columns, rapid-update phased-array radar observations, and polarimetric signatures of convective updrafts and microphysical processes.
+
+### 4. Ice-Particle Scattering and Orientation
+
+Ice-particle orientation, cloud radar observations, and electromagnetic scattering simulations, with applications to the interpretation of radar measurements in ice clouds.
+
+
 
 ## Teaching & Science Communication
 
