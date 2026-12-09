@@ -341,7 +341,55 @@ permalink: /
   }
 }
 </style>
+/* Full-width editorial hero */
 
+.post-title {
+  display: none;
+}
+
+.home-hero {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  margin-left: -50vw;
+  max-width: none;
+
+  min-height: 620px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 50px;
+
+  padding: 90px clamp(40px, 9vw, 160px);
+  margin-bottom: 85px;
+
+  border-radius: 0;
+}
+
+.home-hero h1 {
+  font-size: clamp(42px, 4.5vw, 68px);
+  white-space: normal;
+}
+
+.home-hero-visual {
+  min-height: 420px;
+}
+
+.home-radar {
+  width: min(430px, 90%);
+}
+
+@media (max-width: 650px) {
+  .home-hero {
+    width: 100vw;
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding: 55px 25px;
+    gap: 20px;
+  }
+
+  .home-hero-visual {
+    min-height: 280px;
+  }
+}
 <!-- HERO -->
 
 <div class="home-hero">
