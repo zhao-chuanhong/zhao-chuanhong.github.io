@@ -40,32 +40,17 @@ permalink: /
 
 </div>
 
+
 ## About Me
 
-Welcome to my academic homepage.
+I am an Associate Professor in the School of Atmospheric Sciences at Chengdu University of Information Technology. My research examines how dynamics, microphysics, and electrical processes interact during the formation and evolution of thunderstorms. I combine polarimetric weather radar, rapid-update phased-array radar, lightning observations, and surface measurements to investigate the physical processes behind observable storm signatures.
 
-My research interests are in atmospheric physics, with a particular focus on thunderstorm electricity, cloud physics, and precipitation processes.
+A central focus of my work is interpreting differential reflectivity (ZDR) and specific differential phase (KDP) columns in relation to updraft evolution, mixed-phase microphysics, and lightning activity. I also investigate the microphysical controls on minute-scale rainfall variability and the influence of particle orientation on polarimetric radar measurements.
 
-I am interested in understanding the physical processes governing thunderstorm development, electrical charge separation, and the evolution of charge structures within convective clouds.
+I received my Ph.D. in Atmospheric Science from Fudan University in June 2022 and have undertaken postdoctoral research at Fudan University and the University of Helsinki. My research in Helsinki extends to ice-particle scattering and orientation using cloud radar observations and electromagnetic scattering simulations.
 
-## Research Interests
+I welcome collaboration on radar meteorology, thunderstorm microphysics and electrification, and observations of rapidly evolving precipitation.
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 24px 0;">
-
-  <div style="padding: 22px; border: 1px solid #DCE5ED; border-radius: 10px;">
-    <h3 style="color: #16466B; margin-top: 0;">Thunderstorm Electricity</h3>
-    <p>Electrical charge structures, thunderstorm electrification processes, and lightning activity.</p>
-  </div>
-
-  <div style="padding: 22px; border: 1px solid #DCE5ED; border-radius: 10px;">
-    <h3 style="color: #16466B; margin-top: 0;">Cloud and Precipitation Physics</h3>
-    <p>Cloud microphysics, ice-phase processes, and precipitation formation.</p>
-  </div>
-
-  <div style="padding: 22px; border: 1px solid #DCE5ED; border-radius: 10px;">
-    <h3 style="color: #16466B; margin-top: 0;">Thunderstorm Observations</h3>
-    <p>Observational techniques and analysis of atmospheric electrical and meteorological measurements.</p>
-  </div>
 
 </div>
 
