@@ -146,7 +146,7 @@ permalink: /
   gap: 35px;
   min-height: 470px;
   padding: 65px 55px;
-  margin: 12px 0 65px;
+  margin: 0 0 65px !important;
   border-radius: 4px;
   color: #fff;
   background:
