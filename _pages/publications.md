@@ -18,10 +18,6 @@ nav_order: 2
       RESEARCH OUTPUTS / PUBLICATIONS
     </div>
 
-    <h1 class="publications-main-title">
-      Publications
-    </h1>
-
     <p class="publications-intro">
       Research contributions in thunderstorm electricity,
       cloud microphysics, radar meteorology, and atmospheric observations.
