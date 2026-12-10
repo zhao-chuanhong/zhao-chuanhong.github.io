@@ -776,7 +776,8 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
   </div>
 
   <h2 class="home-about-academic-title">
-    Education & Academic Experience
+    Education<br>
+    & Academic Experience
   </h2>
 
   <div class="home-timeline">
