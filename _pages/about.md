@@ -1117,8 +1117,7 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
       </div>
 
       <h3 class="teaching-brand-title">
-        Thunderstorm<br>
-        Science
+        Thunderstorm Science
       </h3>
 
       <div class="teaching-brand-subtitle">
