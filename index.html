@@ -651,12 +651,14 @@
 }
 /* Remove the top gap above Home Hero */
 
-.post:has(.home-hero) {
+#main:has(.home-hero),
+main.container:has(.home-hero) {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
 
-#main:has(.home-hero) {
+.post:has(.home-hero) {
+  margin-top: 0 !important;
   padding-top: 0 !important;
 }
 
