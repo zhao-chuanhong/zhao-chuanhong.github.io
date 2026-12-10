@@ -478,9 +478,17 @@ permalink: /
 }
 
 .home-about-intro {
-  color: #40546A;
+  color: #344B60;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 17px;
-  line-height: 2.2;
+  font-weight: 400;
+  line-height: 1.95;
+  letter-spacing: 0.1px;
+  text-align: left;
+}
+
+.home-about-intro p {
+  margin-bottom: 24px;
 }
 
 .home-about-intro p {
