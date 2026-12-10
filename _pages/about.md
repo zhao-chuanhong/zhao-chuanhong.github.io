@@ -517,39 +517,42 @@ permalink: /
   margin-bottom: 18px;
 }
 
+
+/* ABOUT ME — Academic Background */
+
 .home-about-right {
-  padding-top: 48px;
+  padding-top: 0;
 }
 
 .home-about-focus-label {
   color: #1683B8;
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 700;
-  letter-spacing: 2.5px;
-  margin-bottom: 20px;
+  letter-spacing: 3.5px;
+  margin-bottom: 26px;
 }
 
-.home-about-focus {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0;
-  border-top: 1px solid #DCE7EF;
+.home-about-academic-title {
+  color: #123B60;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+  margin: 0 0 28px;
 }
 
-.home-about-focus-item {
-  padding: 22px 16px 22px 0;
-  border-bottom: 1px solid #DCE7EF;
+.home-timeline {
+  border-left: 2px solid #C9E3F2;
+  padding-left: 28px;
+  margin: 25px 0 10px 28px;
 }
 
-.home-about-focus-number {
-  color: #1683B8;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  margin-bottom: 10px;
+.home-timeline-item {
+  position: relative;
+  margin-bottom: 30px;
 }
 
-.home-about-focus-item h3 {
+.home-timeline-item h3 {
   color: #123B60;
   font-size: 20px;
   font-weight: 700;
@@ -557,34 +560,13 @@ permalink: /
   margin: 0 0 9px;
 }
 
-.home-about-focus-item p {
-  color: #65788A;
-  font-size: 15px;
-  line-height: 1.9;
+.home-timeline-item p {
+  color: #526477;
+  font-size: 16px;
+  line-height: 1.8;
   margin: 0;
 }
 
-.home-about-method {
-  margin-top: 28px;
-  padding: 22px 25px;
-  background: #F3F8FB;
-  border-left: 3px solid #28A9D2;
-}
-
-.home-about-method-label {
-  color: #1683B8;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 9px;
-}
-
-.home-about-method p {
-  color: #40546A;
-  font-size: 13px;
-  line-height: 1.9;
-  margin: 0;
-}
 
 @media (max-width: 768px) {
   .home-about {
