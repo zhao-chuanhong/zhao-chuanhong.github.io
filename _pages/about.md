@@ -649,20 +649,15 @@ permalink: /
   font-weight: 600;
   letter-spacing: 0.4px;
 }
-/* Remove the top gap above Home Hero */
+/* HOME — Remove Default Page Header and Top Gap */
 
-body.fixed-top-nav .container[role="main"]:has(.home-hero) {
+body.fixed-top-nav > .container[role="main"] {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
 
-.post:has(.home-hero) {
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-.home-hero {
-  margin-top: 0 !important;
+body.fixed-top-nav > .container[role="main"] > .post > .post-header {
+  display: none !important;
 }
 </style>
 
