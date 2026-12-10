@@ -854,23 +854,123 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
 <!-- TEACHING AND OUTREACH -->
 
-<div class="home-section">
 
-  <div class="home-section-label">TEACHING & OUTREACH</div>
-  <h2 class="home-section-title">Teaching & Science Communication</h2>
+<!-- TEACHING AND OUTREACH -->
 
-  <div class="home-outreach">
+<div class="home-section home-teaching-section">
 
-    <h3>雷暴圈 | Thunderstorm Circle</h3>
+  <div class="home-section-label">
+    TEACHING & OUTREACH
+  </div>
 
-    <p>
-      I am also interested in atmospheric science education and scientific communication. Through <strong>雷暴圈 (Thunderstorm Circle)</strong>, I participate in communicating research advances in thunderstorm electricity and atmospheric physics, while exploring new approaches to student learning and research training.
-    </p>
+  <h2 class="home-section-title">
+    Teaching & Science Communication
+  </h2>
 
-    <p style="font-size: 13px; color: #1683B8; font-weight: 600; margin-bottom: 0;">
-      Atmospheric Science · Thunderstorm Electricity · Science Communication
-    </p>
+  <div class="teaching-layout">
+
+    <!-- LEFT: TEACHING -->
+
+    <div class="teaching-courses">
+
+      <div class="teaching-column-label">
+        01 / TEACHING
+      </div>
+
+      <h3 class="teaching-heading">
+        Courses Taught
+      </h3>
+
+      <div class="teaching-course-list">
+
+        <div class="teaching-course-item">
+          <span class="teaching-course-number">01</span>
+          <span>Cloud and Precipitation Physics</span>
+        </div>
+
+        <div class="teaching-course-item">
+          <span class="teaching-course-number">02</span>
+          <span>Fundamentals of Atmospheric Electricity</span>
+        </div>
+
+        <div class="teaching-course-item">
+          <span class="teaching-course-number">03</span>
+          <span>Satellite Meteorology</span>
+        </div>
+
+        <div class="teaching-course-item">
+          <span class="teaching-course-number">04</span>
+          <span>Atmospheric Observation</span>
+        </div>
+
+        <div class="teaching-course-item">
+          <span class="teaching-course-number">05</span>
+          <span>Radar Meteorology</span>
+        </div>
+
+        <div class="teaching-course-item">
+          <span class="teaching-course-number">06</span>
+          <span>Advanced Atmospheric Physics</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT: SCIENCE COMMUNICATION -->
+
+    <div class="teaching-outreach">
+
+      <div class="teaching-column-label">
+        02 / ACADEMIC OUTREACH
+      </div>
+
+      <h3 class="teaching-brand-title">
+        Thunderstorm<br>
+        Science
+      </h3>
+
+      <div class="teaching-brand-subtitle">
+        雷暴圈 · Chinese-language Science Communication Platform
+      </div>
+
+      <div class="teaching-brand-description">
+        Through my Chinese-language science communication platform,
+        <strong>雷暴圈 (Thunderstorm Science)</strong>, I share discussions
+        of thunderstorm science, radar observations, and atmospheric electricity.
+      </div>
+
+      <div class="teaching-featured-series">
+
+        <div class="teaching-series-label">
+          FEATURED SERIES
+        </div>
+
+        <h4>Classic Rereading</h4>
+
+        <p>
+          Revisiting influential studies and field experiments,
+          examining how observations shaped our understanding of storms
+          and which questions remain open.
+        </p>
+
+      </div>
+
+      <div class="teaching-qr-area">
+
+        <div class="teaching-qr-caption">
+          FOLLOW ON WECHAT
+        </div>
+
+        <div class="teaching-qr-placeholder">
+          QR CODE
+        </div>
+
+      </div>
+
+    </div>
 
   </div>
+
 </div>
 ---
