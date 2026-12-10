@@ -789,53 +789,37 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
   <div class="home-about-right">
 
+  
     <div class="home-about-focus-label">
-      RESEARCH DIMENSIONS
+      ACADEMIC BACKGROUND
     </div>
 
-    <div class="home-about-focus">
+    <div class="home-timeline">
 
-      <div class="home-about-focus-item">
-        <div class="home-about-focus-number">01 / ELECTRICITY</div>
-        <h3>Thunderstorm Electricity</h3>
+      <div class="home-timeline-item">
+        <h3>Ph.D. in Atmospheric Science</h3>
         <p>
-          Electrical charge structures, lightning activity,
-          and electrification processes in thunderstorms.
+          Fudan University · June 2022
         </p>
       </div>
 
-      <div class="home-about-focus-item">
-        <div class="home-about-focus-number">02 / MICROPHYSICS</div>
-        <h3>Cloud Microphysics</h3>
+      <div class="home-timeline-item">
+        <h3>Postdoctoral Research</h3>
         <p>
-          Mixed-phase processes, ice particles,
-          and the formation of precipitation.
+          Fudan University and University of Helsinki
         </p>
       </div>
 
-      <div class="home-about-focus-item">
-        <div class="home-about-focus-number">03 / RADAR</div>
-        <h3>Radar Meteorology</h3>
+      <div class="home-timeline-item">
+        <h3>Associate Professor</h3>
         <p>
-          Polarimetric radar signatures, ZDR and KDP columns,
-          and convective storm observations.
-        </p>
-      </div>
-
-      <div class="home-about-focus-item">
-        <div class="home-about-focus-number">04 / ICE PHYSICS</div>
-        <h3>Ice-Particle Physics</h3>
-        <p>
-          Particle orientation, cloud radar observations,
-          and electromagnetic scattering simulations.
+          School of Atmospheric Sciences<br>
+          Chengdu University of Information Technology
         </p>
       </div>
 
     </div>
 
-    <div class="home-about-method">
-      <div class="home-about-method-label">
-        RESEARCH APPROACH
       </div>
       <p>
         Combining atmospheric observations and physical interpretation
