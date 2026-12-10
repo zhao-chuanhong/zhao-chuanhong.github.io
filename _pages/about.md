@@ -455,25 +455,26 @@ permalink: /
 
 .home-about-eyebrow {
   color: #1683B8;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
-  letter-spacing: 3px;
-  margin-bottom: 20px;
+  letter-spacing: 3.5px;
+  margin-bottom: 26px;
 }
 
 .home-about-title {
-  color: #102F4D;
-  font-size: clamp(32px, 3.5vw, 43px);
-  font-weight: 700;
-  line-height: 1.2;
-  margin: 0 0 25px;
+  color: #123B60;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+  margin: 0 0 28px;
 }
 
 .home-about-line {
-  width: 52px;
+  width: 62px;
   height: 3px;
   background: #28A9D2;
-  margin-bottom: 28px;
+  margin-bottom: 30px;
 }
 
 .home-about-intro {
@@ -652,11 +653,10 @@ permalink: /
       ABOUT ME / 01
     </div>
 
-    <h2 class="home-about-title">
-      Understanding the<br>
-      Physics of<br>
-      Thunderstorms.
-    </h2>
+ <h2 class="home-about-title">
+  Researcher in<br>
+  Atmospheric Physics
+</h2>
 
     <div class="home-about-line"></div>
 
