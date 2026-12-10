@@ -6,6 +6,16 @@ permalink: /
 
 <style>
 .home-section {
+  width: 100vw;
+  max-width: none;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+
+  padding-left: clamp(75px, 10vw, 170px);
+  padding-right: clamp(75px, 10vw, 170px);
+
   margin: 58px 0;
 }
 
