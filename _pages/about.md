@@ -853,7 +853,7 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
 <div class="home-section">
 
-  <div class="home-section-label">02 / RESEARCH</div>
+  <div class="home-section-label">RESEARCH</div>
   <h2 class="home-section-title">Research Interests</h2>
 
   <div class="home-card-grid">
@@ -897,7 +897,7 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
 <div class="home-section">
 
-  <div class="home-section-label">03 / ACADEMIC BACKGROUND</div>
+  <div class="home-section-label">ACADEMIC BACKGROUND</div>
   <h2 class="home-section-title">Education & Academic Experience</h2>
 
   <div class="home-timeline">
@@ -925,7 +925,7 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
 <div class="home-section">
 
-  <div class="home-section-label">04 / TEACHING & OUTREACH</div>
+  <div class="home-section-label">TEACHING & OUTREACH</div>
   <h2 class="home-section-title">Teaching & Science Communication</h2>
 
   <div class="home-outreach">
