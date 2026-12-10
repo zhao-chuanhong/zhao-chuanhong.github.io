@@ -854,9 +854,6 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
 <!-- TEACHING AND OUTREACH -->
 
-
-<!-- TEACHING AND OUTREACH -->
-
 <div class="home-section home-teaching-section">
 
   <div class="home-section-label">
@@ -969,7 +966,7 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
       </div>
 
     </div>
-
+</div>
   </div>
 
 </div>
