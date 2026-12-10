@@ -479,8 +479,8 @@ permalink: /
 
 .home-about-intro {
   color: #40546A;
-  font-size: 25px;
-  line-height: 2.5;
+  font-size: 17px;
+  line-height: 2.2;
 }
 
 .home-about-intro p {
@@ -493,7 +493,7 @@ permalink: /
 
 .home-about-focus-label {
   color: #1683B8;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 2.5px;
   margin-bottom: 20px;
@@ -521,7 +521,7 @@ permalink: /
 
 .home-about-focus-item h3 {
   color: #123B60;
-  font-size: 17px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 1.45;
   margin: 0 0 9px;
@@ -529,8 +529,8 @@ permalink: /
 
 .home-about-focus-item p {
   color: #65788A;
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 15px;
+  line-height: 1.9;
   margin: 0;
 }
 
