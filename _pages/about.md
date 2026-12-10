@@ -851,34 +851,6 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
   </div>
 </div>
 
-<!-- ACADEMIC EXPERIENCE -->
-
-<div class="home-section">
-
-  <div class="home-section-label">ACADEMIC BACKGROUND</div>
-  <h2 class="home-section-title">Education & Academic Experience</h2>
-
-  <div class="home-timeline">
-
-    <div class="home-timeline-item">
-      <h3>Postdoctoral Research</h3>
-      <p>University of Helsinki, Finland</p>
-      <p>Ice-particle orientation, cloud radar observations, and electromagnetic scattering simulations.</p>
-    </div>
-
-    <div class="home-timeline-item">
-      <h3>Postdoctoral Research</h3>
-      <p>Fudan University, China</p>
-    </div>
-
-    <div class="home-timeline-item">
-      <h3>Ph.D. in Atmospheric Science</h3>
-      <p>Fudan University, China · June 2022</p>
-    </div>
-
-  </div>
-</div>
-
 <!-- TEACHING AND OUTREACH -->
 
 <div class="home-section">
