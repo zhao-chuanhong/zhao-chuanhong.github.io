@@ -31,46 +31,58 @@ permalink: /
   color: #40546A;
 }
 
+
+/* RESEARCH INTERESTS — Editorial Grid */
+
 .home-card-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 24px;
+  gap: 24px;
+  margin-top: 34px;
+  align-items: stretch;
 }
 
 .home-card {
-  background: linear-gradient(145deg, #F4F9FD, #FFFFFF);
-  border: 1px solid #DCEAF4;
-  border-radius: 12px;
-  padding: 25px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+  min-height: 235px;
+  padding: 32px 34px;
+  background: #FFFFFF;
+  border: 1px solid #D8E5EE;
+  border-top: 3px solid #1683B8;
+  border-radius: 4px;
+  box-shadow: 0 4px 18px rgba(20, 65, 100, 0.035);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .home-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 28px rgba(20, 65, 100, 0.09);
+  box-shadow: 0 12px 30px rgba(20, 65, 100, 0.09);
 }
 
 .home-card-number {
   color: #1683B8;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
+  line-height: 1.6;
 }
 
 .home-card h3 {
   color: #123B60;
-  font-size: 19px;
-  margin-top: 12px;
-  margin-bottom: 12px;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 17px 0 13px;
 }
 
 .home-card p {
   color: #526477;
-  font-size: 14px;
-  line-height: 1.8;
-  margin-bottom: 0;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  margin: 0;
 }
+
 
 .home-timeline {
   border-left: 2px solid #C9E3F2;
