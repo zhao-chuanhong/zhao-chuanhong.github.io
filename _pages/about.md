@@ -479,8 +479,8 @@ permalink: /
 
 .home-about-intro {
   color: #40546A;
-  font-size: 15px;
-  line-height: 2;
+  font-size: 17px;
+  line-height: 2.1;
 }
 
 .home-about-intro p {
@@ -650,7 +650,7 @@ permalink: /
   <div class="home-about-left">
 
     <div class="home-about-eyebrow">
-      ABOUT ME / 01
+      ABOUT ME
     </div>
 
  <h2 class="home-about-title">
