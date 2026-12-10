@@ -588,6 +588,68 @@ permalink: /
   padding-right: clamp(75px, 10vw, 170px);
 }
 
+/* HOME HERO — Typography Refinement */
+
+.home-hero {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+.home-hero-kicker {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  line-height: 1.6;
+}
+
+.home-hero h1 {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(46px, 5vw, 64px);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.home-hero-name-cn {
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  line-height: 1.5;
+}
+
+.home-hero-role {
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.2px;
+}
+
+.home-hero-affiliation {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.2px;
+}
+
+.home-hero-focus-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.home-hero-focus {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.2px;
+}
+
+.home-hero-links {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
 </style>
 
 <!-- HERO -->
