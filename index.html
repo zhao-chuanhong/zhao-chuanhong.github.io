@@ -663,6 +663,199 @@ body.fixed-top-nav > .container[role="main"] {
 body.fixed-top-nav > .container[role="main"] > .post > .post-header {
   display: none !important;
 }
+  /* =========================================
+   TEACHING & OUTREACH
+========================================= */
+
+.home-teaching-section {
+  background: #F0F4F7;
+  padding-top: 46px;
+  padding-bottom: 46px;
+}
+
+.teaching-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 30px;
+  align-items: stretch;
+  margin-top: 32px;
+}
+
+/* LEFT: COURSES */
+
+.teaching-courses {
+  padding: 30px 12px 24px 0;
+}
+
+.teaching-column-label {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  margin-bottom: 16px;
+}
+
+.teaching-heading {
+  color: #123B60;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.teaching-course-list {
+  border-top: 1px solid #CBD8E2;
+}
+
+.teaching-course-item {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  border-bottom: 1px solid #CBD8E2;
+  color: #29445D;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.teaching-course-number {
+  color: #1683B8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* RIGHT: SCIENCE COMMUNICATION */
+
+.teaching-outreach {
+  background: #0B1E3A;
+  color: #FFFFFF;
+  padding: 36px 38px;
+  min-width: 0;
+}
+
+.teaching-outreach .teaching-column-label {
+  color: #55C7E8;
+}
+
+.teaching-brand-title {
+  color: #FFFFFF;
+  font-size: clamp(34px, 3.5vw, 48px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1px;
+  margin: 18px 0 12px;
+}
+
+.teaching-brand-subtitle {
+  color: #8FCDE0;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.teaching-brand-description {
+  color: #D5E1EC;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.teaching-brand-description strong {
+  color: #FFFFFF;
+}
+
+.teaching-featured-series {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 28px;
+  padding-top: 22px;
+}
+
+.teaching-series-label {
+  color: #55C7E8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.teaching-featured-series h4 {
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 650;
+  margin: 0 0 10px;
+}
+
+.teaching-featured-series p {
+  color: #C2D0DF;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.teaching-qr-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 26px;
+  padding-top: 20px;
+}
+
+.teaching-qr-caption {
+  color: #8FCDE0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.teaching-qr-placeholder {
+  width: 88px;
+  height: 88px;
+  flex: 0 0 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  color: #123B60;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .teaching-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .teaching-courses {
+    padding-right: 0;
+  }
+
+  .teaching-outreach {
+    padding: 30px 26px;
+  }
+}
+
+@media (max-width: 500px) {
+  .teaching-outreach {
+    padding: 26px 20px;
+  }
+
+  .teaching-course-item {
+    font-size: 14px;
+  }
+
+  .teaching-qr-placeholder {
+    width: 72px;
+    height: 72px;
+    flex-basis: 72px;
+  }
+}
 </style> <div class="home-hero"> <div class="home-hero-content"> <div class="home-hero-kicker"> ATMOSPHERIC SCIENCE · RESEARCH </div> <h1> Chuanhong Zhao <span class="home-hero-name-cn">赵川鸿</span> </h1> <div class="home-hero-role"> Associate Professor </div> <div class="home-hero-affiliation"> School of Atmospheric Sciences<br> Chengdu University of Information Technology, China </div> <div class="home-hero-divider"></div> <div class="home-hero-focus-label"> RESEARCH FOCUS </div> <div class="home-hero-focus"> Thunderstorm Electricity<br> Cloud Microphysics<br> Radar Meteorology </div> <div class="home-hero-links"> Email: <a href="mailto:zch@cuit.edu.cn">zch@cuit.edu.cn</a><br> ORCID: <a href="https://orcid.org/0000-0001-6307-8647" target="_blank" rel="noopener"> 0000-0001-6307-8647 </a> </div> </div> <div class="home-hero-visual"> <div class="home-radar"> <div class="home-radar-center"></div> <div class="home-radar-point one"></div> <div class="home-radar-point two"></div> <div class="home-radar-point three"></div> <div class="home-radar-caption"> ATMOSPHERIC OBSERVATION </div> </div> </div> </div> <section class="home-about"> <div class="home-about-left"> <div class="home-about-eyebrow"> ABOUT ME </div> <h2 class="home-about-title"> Researcher in<br> Atmospheric Physics </h2> <div class="home-about-line"></div> <div class="home-about-intro"> <p> I am an Associate Professor in the School of Atmospheric Sciences at Chengdu University of Information Technology. My research focuses on the physical processes governing the formation and evolution of thunderstorms, particularly the interactions among storm dynamics, cloud microphysics, and atmospheric electricity. </p> <p> I combine advanced weather radar observations, lightning measurements, and surface-based observations to investigate convective storm structures, precipitation processes, and electrical activity. </p> <p> I received my Ph.D. in Atmospheric Science from Fudan University in June 2022 and subsequently conducted postdoctoral research at Fudan University and the University of Helsinki. </p> </div> </div> <div class="home-about-right"> <div class="home-about-focus-label"> ACADEMIC BACKGROUND </div> <h2 class="home-about-academic-title"> Education<br> &amp; Academic Experience </h2> <div class="home-timeline"> <div class="home-timeline-item"> <h3>Ph.D. in Atmospheric Science</h3> <p>Fudan University · June 2022</p> </div> <div class="home-timeline-item"> <h3>Postdoctoral Research</h3> <p>Fudan University and University of Helsinki</p> </div> <div class="home-timeline-item"> <h3>Associate Professor</h3> <p> School of Atmospheric Sciences<br> Chengdu University of Information Technology </p> </div> </div> </div> </section> <div class="home-section"> <div class="home-section-label">RESEARCH</div> <h2 class="home-section-title">Research Interests</h2> <div class="home-card-grid"> <div class="home-card"> <div class="home-card-number">01 — ATMOSPHERIC ELECTRICITY</div> <h3>Thunderstorm Dynamics and Electrification</h3> <p> Thunderstorm development and evolution, electrical charge structures, lightning activity, and the interactions between storm dynamics and electrical processes. </p> </div> <div class="home-card"> <div class="home-card-number">02 — CLOUD PHYSICS</div> <h3>Cloud Microphysics and Precipitation</h3> <p> Mixed-phase microphysics, minute-scale rainfall variability, precipitation formation, and microphysical processes governing convective precipitation. </p> </div> <div class="home-card"> <div class="home-card-number">03 — RADAR METEOROLOGY</div> <h3>Polarimetric Radar Meteorology</h3> <p> ZDR and KDP columns, rapid-update phased-array radar observations, and polarimetric signatures of convective updrafts and microphysical processes. </p> </div> <div class="home-card"> <div class="home-card-number">04 — ICE-PARTICLE PHYSICS</div> <h3>Ice-Particle Scattering and Orientation</h3> <p> Ice-particle orientation, cloud radar observations, and electromagnetic scattering simulations for interpreting radar measurements in ice clouds. </p> </div> </div> </div> <div class="home-section home-teaching-section"> <div class="home-section-label"> TEACHING &amp; OUTREACH </div> <h2 class="home-section-title"> Teaching &amp; Science Communication </h2> <div class="teaching-layout"> <div class="teaching-courses"> <div class="teaching-column-label"> 01 / TEACHING </div> <h3 class="teaching-heading"> Courses Taught </h3> <div class="teaching-course-list"> <div class="teaching-course-item"> <span class="teaching-course-number">01</span> <span>Cloud and Precipitation Physics</span> </div> <div class="teaching-course-item"> <span class="teaching-course-number">02</span> <span>Fundamentals of Atmospheric Electricity</span> </div> <div class="teaching-course-item"> <span class="teaching-course-number">03</span> <span>Satellite Meteorology</span> </div> <div class="teaching-course-item"> <span class="teaching-course-number">04</span> <span>Atmospheric Observation</span> </div> <div class="teaching-course-item"> <span class="teaching-course-number">05</span> <span>Radar Meteorology</span> </div> <div class="teaching-course-item"> <span class="teaching-course-number">06</span> <span>Advanced Atmospheric Physics</span> </div> </div> </div> <div class="teaching-outreach"> <div class="teaching-column-label"> 02 / ACADEMIC OUTREACH </div> <h3 class="teaching-brand-title"> Thunderstorm<br> Science </h3> <div class="teaching-brand-subtitle"> 雷暴圈 · Chinese-language Science Communication Platform </div> <div class="teaching-brand-description"> Through my Chinese-language science communication platform, <strong>雷暴圈 (Thunderstorm Science)</strong>, I share discussions of thunderstorm science, radar observations, and atmospheric electricity. </div> <div class="teaching-featured-series"> <div class="teaching-series-label"> FEATURED SERIES </div> <h4>Classic Rereading</h4> <p> Revisiting influential studies and field experiments, examining how observations shaped our understanding of storms and which questions remain open. </p> </div> <div class="teaching-qr-area"> <div class="teaching-qr-caption"> FOLLOW ON WECHAT </div> <div class="teaching-qr-placeholder"> QR CODE </div> </div> </div> </div> </div> <hr> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Chuanhong Zhao. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
