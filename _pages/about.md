@@ -789,43 +789,37 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
   <div class="home-about-right">
 
-  
-    <div class="home-about-focus-label">
-      ACADEMIC BACKGROUND
+  <div class="home-about-focus-label">
+    ACADEMIC BACKGROUND
+  </div>
+
+  <h2 class="home-about-academic-title">
+    Education & Academic Experience
+  </h2>
+
+  <div class="home-timeline">
+
+    <div class="home-timeline-item">
+      <h3>Ph.D. in Atmospheric Science</h3>
+      <p>Fudan University · June 2022</p>
     </div>
 
-    <div class="home-timeline">
-
-      <div class="home-timeline-item">
-        <h3>Ph.D. in Atmospheric Science</h3>
-        <p>
-          Fudan University · June 2022
-        </p>
-      </div>
-
-      <div class="home-timeline-item">
-        <h3>Postdoctoral Research</h3>
-        <p>
-          Fudan University and University of Helsinki
-        </p>
-      </div>
-
-      <div class="home-timeline-item">
-        <h3>Associate Professor</h3>
-        <p>
-          School of Atmospheric Sciences<br>
-          Chengdu University of Information Technology
-        </p>
-      </div>
-
+    <div class="home-timeline-item">
+      <h3>Postdoctoral Research</h3>
+      <p>Fudan University and University of Helsinki</p>
     </div>
 
-      </div>
+    <div class="home-timeline-item">
+      <h3>Associate Professor</h3>
       <p>
-        Combining atmospheric observations and physical interpretation
-        to understand the evolving structures and processes of convective storms.
+        School of Atmospheric Sciences<br>
+        Chengdu University of Information Technology
       </p>
     </div>
+
+  </div>
+
+</div>
 
   </div>
 
