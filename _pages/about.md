@@ -649,7 +649,20 @@ permalink: /
   font-weight: 600;
   letter-spacing: 0.4px;
 }
+/* Remove the top gap above Home Hero */
 
+.post:has(.home-hero) {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+#main:has(.home-hero) {
+  padding-top: 0 !important;
+}
+
+.home-hero {
+  margin-top: 0 !important;
+}
 </style>
 
 <!-- HERO -->
