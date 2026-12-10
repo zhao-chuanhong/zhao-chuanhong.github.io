@@ -566,7 +566,18 @@ permalink: /
     padding-top: 0;
   }
 }
+/* About Me — spacing refinement */
 
+/* Remove the white gap between Hero and About Me */
+.home-hero {
+  margin-bottom: 0 !important;
+}
+
+.home-about {
+  margin-top: 0 !important;
+  padding-left: clamp(75px, 10vw, 170px);
+  padding-right: clamp(75px, 10vw, 170px);
+}
 
 </style>
 
