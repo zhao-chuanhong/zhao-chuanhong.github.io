@@ -684,7 +684,7 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 /* LEFT: COURSES */
 
 .teaching-courses {
-  padding: 30px 12px 24px 18px;
+  padding: 30px 12px 24px 36px;
 }
 
 .teaching-column-label {
