@@ -651,8 +651,7 @@ permalink: /
 }
 /* Remove the top gap above Home Hero */
 
-#main:has(.home-hero),
-main.container:has(.home-hero) {
+body.fixed-top-nav .container[role="main"]:has(.home-hero) {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
