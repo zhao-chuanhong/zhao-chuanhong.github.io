@@ -663,6 +663,199 @@ body.fixed-top-nav > .container[role="main"] {
 body.fixed-top-nav > .container[role="main"] > .post > .post-header {
   display: none !important;
 }
+  /* =========================================
+   TEACHING & OUTREACH
+========================================= */
+
+.home-teaching-section {
+  background: #F0F4F7;
+  padding-top: 46px;
+  padding-bottom: 46px;
+}
+
+.teaching-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 30px;
+  align-items: stretch;
+  margin-top: 32px;
+}
+
+/* LEFT: COURSES */
+
+.teaching-courses {
+  padding: 30px 12px 24px 0;
+}
+
+.teaching-column-label {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  margin-bottom: 16px;
+}
+
+.teaching-heading {
+  color: #123B60;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.teaching-course-list {
+  border-top: 1px solid #CBD8E2;
+}
+
+.teaching-course-item {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  border-bottom: 1px solid #CBD8E2;
+  color: #29445D;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.teaching-course-number {
+  color: #1683B8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* RIGHT: SCIENCE COMMUNICATION */
+
+.teaching-outreach {
+  background: #0B1E3A;
+  color: #FFFFFF;
+  padding: 36px 38px;
+  min-width: 0;
+}
+
+.teaching-outreach .teaching-column-label {
+  color: #55C7E8;
+}
+
+.teaching-brand-title {
+  color: #FFFFFF;
+  font-size: clamp(34px, 3.5vw, 48px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1px;
+  margin: 18px 0 12px;
+}
+
+.teaching-brand-subtitle {
+  color: #8FCDE0;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.teaching-brand-description {
+  color: #D5E1EC;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.teaching-brand-description strong {
+  color: #FFFFFF;
+}
+
+.teaching-featured-series {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 28px;
+  padding-top: 22px;
+}
+
+.teaching-series-label {
+  color: #55C7E8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.teaching-featured-series h4 {
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 650;
+  margin: 0 0 10px;
+}
+
+.teaching-featured-series p {
+  color: #C2D0DF;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.teaching-qr-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 26px;
+  padding-top: 20px;
+}
+
+.teaching-qr-caption {
+  color: #8FCDE0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.teaching-qr-placeholder {
+  width: 88px;
+  height: 88px;
+  flex: 0 0 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  color: #123B60;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .teaching-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .teaching-courses {
+    padding-right: 0;
+  }
+
+  .teaching-outreach {
+    padding: 30px 26px;
+  }
+}
+
+@media (max-width: 500px) {
+  .teaching-outreach {
+    padding: 26px 20px;
+  }
+
+  .teaching-course-item {
+    font-size: 14px;
+  }
+
+  .teaching-qr-placeholder {
+    width: 72px;
+    height: 72px;
+    flex-basis: 72px;
+  }
+}
 </style>
 
 <!-- HERO -->
