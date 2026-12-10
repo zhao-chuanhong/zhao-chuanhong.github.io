@@ -684,7 +684,7 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 /* LEFT: COURSES */
 
 .teaching-courses {
-  padding: 30px 12px 24px 0;
+  padding: 30px 12px 24px 18px;
 }
 
 .teaching-column-label {
@@ -697,13 +697,14 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
 
 .teaching-heading {
   color: #123B60;
-  font-size: 25px;
+  font-size: 27px;
   font-weight: 700;
   margin: 0 0 24px;
 }
 
 .teaching-course-list {
-  border-top: 1px solid #CBD8E2;
+  border-top: none;
+  max-width: 470px;
 }
 
 .teaching-course-item {
@@ -711,10 +712,10 @@ body.fixed-top-nav > .container[role="main"] > .post > .post-header {
   grid-template-columns: 42px minmax(0, 1fr);
   align-items: center;
   gap: 12px;
-  min-height: 58px;
+  min-height: 64px;
   border-bottom: 1px solid #CBD8E2;
   color: #29445D;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 500;
   line-height: 1.5;
 }
