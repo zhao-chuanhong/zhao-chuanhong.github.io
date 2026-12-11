@@ -487,9 +487,9 @@ body:has(.publications-page) .navbar .navbar-toggler {
   border-bottom: 1px solid #E5EBF0;
 }
 
-/* Enlarge posters in single-paper years to balance the full-width layout. */
+/* Match poster width to the two-column publication cards. */
 .publication-grid:has(> .publication-item:only-child) > .publication-item {
-  grid-template-columns: minmax(360px, 40%) minmax(0, 1fr);
+  grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
   gap: 28px;
 }
 
@@ -521,11 +521,11 @@ body:has(.publications-page) .navbar .navbar-toggler {
 
 .publication-journal {
   color: #1683B8;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 800;
-  letter-spacing: 1.05px;
+  letter-spacing: 1.1px;
   line-height: 1.5;
-  margin: 0 0 9px;
+  margin: 0 0 10px;
 }
 
 .publication-title {
@@ -686,8 +686,8 @@ body:has(.publications-page) .navbar .navbar-toggler {
   }
 
   .publication-journal {
-    font-size: 9px;
-    letter-spacing: 0.8px;
+    font-size: 10px;
+    letter-spacing: 0.85px;
   }
 }
 
