@@ -143,6 +143,13 @@ body > #header .header-bar {
   border: none;
 }
 
+div.navbar-text,
+.navbar-text {
+  margin-top: 8px !important;
+  margin-bottom: 0px;
+  color: #a6e22e;
+}
+
 .navbar-nav > li > .dropdown-menu {
   margin-top: 0px;
 }
@@ -566,6 +573,11 @@ hr {
   -webkit-box-shadow: none;
   box-shadow: none;
   z-index: 10;
+}
+
+.navbar-text {
+  margin-top: 4px;
+  margin-bottom: 0px;
 }
 
 mark,
