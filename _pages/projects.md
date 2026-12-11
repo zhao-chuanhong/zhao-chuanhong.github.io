@@ -11,6 +11,37 @@ nav_order: 3
 /* PROJECTS — Editorial academic layout */
 .post-title { display: none; }
 
+/* Match the dark academic navigation used on Home */
+.navbar {
+  background-color: #071729 !important;
+  border-bottom: 1px solid rgba(125, 211, 252, 0.18) !important;
+  box-shadow: none !important;
+}
+.navbar .navbar-brand,
+.navbar .navbar-nav .nav-link {
+  color: #D7E8F2 !important;
+  transition: color 0.2s ease;
+}
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+  color: #70D8F5 !important;
+}
+.navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+.navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+.navbar .dropdown-menu {
+  background-color: #102C46;
+  border: 1px solid rgba(125, 211, 252, 0.2);
+}
+.navbar .dropdown-item { color: #D7E8F2; }
+.navbar .dropdown-item:hover {
+  color: #70D8F5;
+  background-color: #183D5B;
+}
+
 .projects-page {
   width: 100vw;
   max-width: none;
@@ -25,9 +56,13 @@ nav_order: 3
 
 .projects-hero {
   position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  box-sizing: border-box;
   overflow: hidden;
   margin: -32px 0 72px;
-  padding: 62px 58px 58px;
+  padding: 72px clamp(75px, 10vw, 170px) 68px;
   color: #fff;
   background:
     radial-gradient(ellipse at 88% 35%, rgba(35, 143, 184, .28), transparent 42%),
@@ -62,10 +97,12 @@ nav_order: 3
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
-  margin: -25px 0 70px;
+  margin: 0 0 76px;
+  clear: both;
 }
 
 .projects-stat {
+  min-width: 0;
   padding: 23px 25px;
   background: #F0F5F8;
   border-left: 3px solid #1683B8;
@@ -80,10 +117,12 @@ nav_order: 3
 }
 
 .projects-stat span {
+  display: block;
   color: #627589;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.5px;
+  line-height: 1.6;
 }
 
 .projects-section {
@@ -255,12 +294,12 @@ nav_order: 3
     padding-right: 28px;
   }
   .projects-hero {
-    padding: 44px 30px;
+    padding: 48px 28px;
     margin-bottom: 55px;
   }
   .projects-overview {
     grid-template-columns: 1fr;
-    margin-top: -20px;
+    margin-bottom: 58px;
   }
   .project-meta {
     grid-template-columns: 1fr 1fr;
@@ -281,7 +320,7 @@ nav_order: 3
     padding-right: 20px;
   }
   .projects-hero {
-    padding: 38px 23px;
+    padding: 42px 22px;
   }
   .project-featured {
     padding: 26px 22px;
@@ -312,7 +351,7 @@ nav_order: 3
   <div class="projects-overview">
     <div class="projects-stat">
       <strong>03</strong>
-      <span>PROJECTS AS PRINCIPAL INVESTIGATOR</span>
+      <span>PI-LED PROJECTS</span>
     </div>
     <div class="projects-stat">
       <strong>01</strong>
