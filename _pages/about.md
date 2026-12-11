@@ -820,6 +820,14 @@ body:has(.home-hero) .post-header {
   box-sizing: border-box;
   background: #FFFFFF;
   image-rendering: pixelated;
+  transition: transform 0.25s ease;
+  transform-origin: center center;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .teaching-qr-image:hover {
+    transform: scale(1.12);
+  }
 }
 
 /* RESPONSIVE */
