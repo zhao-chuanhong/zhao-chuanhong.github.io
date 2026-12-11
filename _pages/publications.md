@@ -37,7 +37,7 @@ nav_order: 2
 
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2026_zdr.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2026_zdr.png' | relative_url }}"
                  alt="ZDR columns in severe thunderstorms">
           </div>
           <div class="publication-info">
@@ -58,7 +58,7 @@ nav_order: 2
 
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2026_impulses.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2026_impulses.png' | relative_url }}"
                  alt="Convective impulses in thunderstorms">
           </div>
           <div class="publication-info">
@@ -90,7 +90,7 @@ nav_order: 2
 
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2025_warning.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2025_warning.png' | relative_url }}"
                  alt="First lightning flash warning method">
           </div>
           <div class="publication-info">
@@ -111,7 +111,7 @@ nav_order: 2
 
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2025_lifecycle.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2025_lifecycle.png' | relative_url }}"
                  alt="Polarimetric structure and lightning activity during thunderstorm life cycle">
           </div>
           <div class="publication-info">
@@ -142,7 +142,7 @@ nav_order: 2
       <div class="publication-grid">
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2024_ice.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2024_ice.png' | relative_url }}"
                  alt="Ice microphysics of isolated thunderstorms">
           </div>
           <div class="publication-info">
@@ -173,7 +173,7 @@ nav_order: 2
       <div class="publication-grid">
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2022_echoes.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2022_echoes.png' | relative_url }}"
                  alt="First echoes of thunderstorms and nonthunderstorms">
           </div>
           <div class="publication-info">
@@ -203,7 +203,7 @@ nav_order: 2
       <div class="publication-grid">
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2021_turbulence.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2021_turbulence.png' | relative_url }}"
                  alt="Thunderstorm turbulence before the first flash">
           </div>
           <div class="publication-info">
@@ -233,7 +233,7 @@ nav_order: 2
       <div class="publication-grid">
         <article class="publication-item">
           <div class="publication-poster">
-            <img src="{{ '/assets/img/publication_preview/pub_2020_hydrometeor.jpg' | relative_url }}"
+            <img src="{{ '/assets/img/publication_preview/pub_2020_hydrometeor.png' | relative_url }}"
                  alt="Hydrometeor identification for X-band dual-polarization radar">
           </div>
           <div class="publication-info">
