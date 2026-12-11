@@ -97,6 +97,12 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+      - name: Check Publications output
+        run: |
+          echo "Checking Publications page..."
+          ls -la _site/publications/ || true
+          find _site -iname "*publication*"
+          
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
