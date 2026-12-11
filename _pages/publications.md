@@ -606,7 +606,8 @@ body:has(.publications-page) .navbar .navbar-toggler {
     column-gap: 24px;
   }
 
-  .publication-item {
+  .publication-item,
+  .publication-grid:has(> .publication-item:only-child) > .publication-item {
     grid-template-columns: 1fr;
     gap: 13px;
   }
