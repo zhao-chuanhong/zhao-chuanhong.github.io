@@ -256,6 +256,17 @@ permalink: /
   justify-content: center;
 }
 
+.home-observation-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  border: 1px solid rgba(141, 216, 245, 0.38);
+  border-radius: 5px;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.28);
+}
+
 .home-radar {
   position: relative;
   width: min(310px, 100%);
@@ -912,15 +923,11 @@ body:has(.home-hero) .post-header {
   </div>
 
   <div class="home-hero-visual">
-    <div class="home-radar">
-      <div class="home-radar-center"></div>
-      <div class="home-radar-point one"></div>
-      <div class="home-radar-point two"></div>
-      <div class="home-radar-point three"></div>
-      <div class="home-radar-caption">
-        ATMOSPHERIC OBSERVATION
-      </div>
-    </div>
+    <img
+      class="home-observation-image"
+      src="/assets/img/atmospheric_observation.jpg"
+      alt="Atmospheric observation and research"
+    >
   </div>
 
 </div>
