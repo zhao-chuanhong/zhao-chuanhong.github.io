@@ -352,6 +352,7 @@ body:has(.publications-page) .navbar .navbar-toggler {
   width: min(1420px, 100%);
   margin: 0 auto;
   padding: 52px clamp(28px, 8.5vw, 145px) 55px;
+  transform: translateX(-60px);
 }
 
 .publications-eyebrow {
@@ -625,6 +626,7 @@ body:has(.publications-page) .navbar .navbar-toggler {
 
   .publications-hero-inner {
     padding: 42px 25px;
+    transform: none;
   }
 
   .publications-hero h1 {
