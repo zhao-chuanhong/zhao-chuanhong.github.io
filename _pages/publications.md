@@ -420,11 +420,14 @@ body:has(.publications-page) .navbar .navbar-toggler {
 }
 
 /* YEAR GROUPS */
-/* Alternate subtle backgrounds to distinguish publication years. */
+/* Full-width alternating backgrounds distinguish publication years. */
 .publication-year-group {
-  padding: 22px 24px 18px;
-  margin: 18px 0;
-  border-radius: 10px;
+  width: 100vw;
+  box-sizing: border-box;
+  position: relative;
+  left: 50%;
+  margin-left: -50vw;
+  padding: 24px clamp(28px, 8.5vw, 145px) 20px;
   background: #FFFFFF;
 }
 
@@ -518,11 +521,11 @@ body:has(.publications-page) .navbar .navbar-toggler {
 
 .publication-journal {
   color: #1683B8;
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 1.1px;
-  line-height: 1.55;
-  margin: 0 0 8px;
+  letter-spacing: 1.05px;
+  line-height: 1.5;
+  margin: 0 0 9px;
 }
 
 .publication-title {
@@ -589,6 +592,11 @@ body:has(.publications-page) .navbar .navbar-toggler {
     padding-right: 5vw;
   }
 
+  .publication-year-group {
+    padding-left: 5vw;
+    padding-right: 5vw;
+  }
+
   .publications-hero-inner {
     padding-left: 5vw;
     padding-right: 5vw;
@@ -647,8 +655,7 @@ body:has(.publications-page) .navbar .navbar-toggler {
   }
 
   .publication-year-group {
-    padding: 18px 16px 14px;
-    margin: 14px 0;
+    padding: 18px 24px 16px;
   }
 
   .year-heading > span:first-child {
@@ -679,7 +686,8 @@ body:has(.publications-page) .navbar .navbar-toggler {
   }
 
   .publication-journal {
-    font-size: 8px;
+    font-size: 9px;
+    letter-spacing: 0.8px;
   }
 }
 
