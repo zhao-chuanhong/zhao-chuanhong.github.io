@@ -810,18 +810,16 @@ body:has(.home-hero) .post-header {
   letter-spacing: 1.8px;
 }
 
-.teaching-qr-placeholder {
+.teaching-qr-image {
+  display: block;
   width: 88px;
   height: 88px;
   flex: 0 0 88px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  object-fit: contain;
+  padding: 5px;
+  box-sizing: border-box;
   background: #FFFFFF;
-  color: #123B60;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
+  image-rendering: pixelated;
 }
 
 /* RESPONSIVE */
@@ -850,7 +848,7 @@ body:has(.home-hero) .post-header {
     font-size: 14px;
   }
 
-  .teaching-qr-placeholder {
+  .teaching-qr-image {
     width: 72px;
     height: 72px;
     flex-basis: 72px;
@@ -1151,9 +1149,11 @@ body:has(.home-hero) .post-header {
           FOLLOW ON WECHAT
         </div>
 
-        <div class="teaching-qr-placeholder">
-          QR CODE
-        </div>
+        <img
+          class="teaching-qr-image"
+          src="{{ '/assets/img/wechat_qr.png' | relative_url }}"
+          alt="WeChat QR code for following Thunderstorm Science"
+        >
 
       </div>
 
