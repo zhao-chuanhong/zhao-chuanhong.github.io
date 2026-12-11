@@ -480,6 +480,12 @@ body:has(.publications-page) .navbar .navbar-toggler {
   border-bottom: 1px solid #E5EBF0;
 }
 
+/* Keep posters visually restrained in full-width, single-paper years. */
+.publication-grid:has(> .publication-item:only-child) > .publication-item {
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+  gap: 28px;
+}
+
 /* POSTER */
 .publication-poster {
   width: 100%;
@@ -654,6 +660,11 @@ body:has(.publications-page) .navbar .navbar-toggler {
     padding: 20px 0;
   }
 
+  .publication-grid:has(> .publication-item:only-child) > .publication-item {
+    grid-template-columns: minmax(0, 38%) minmax(0, 62%);
+    gap: 14px;
+  }
+
   .publication-title {
     font-size: 16px;
   }
@@ -669,6 +680,10 @@ body:has(.publications-page) .navbar .navbar-toggler {
 
 @media (max-width: 420px) {
   .publication-item {
+    grid-template-columns: 1fr;
+  }
+
+  .publication-grid:has(> .publication-item:only-child) > .publication-item {
     grid-template-columns: 1fr;
   }
 
