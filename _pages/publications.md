@@ -420,17 +420,24 @@ body:has(.publications-page) .navbar .navbar-toggler {
 }
 
 /* YEAR GROUPS */
+/* Alternate subtle backgrounds to distinguish publication years. */
 .publication-year-group {
-  padding: 18px 0 10px;
+  padding: 22px 24px 18px;
+  margin: 18px 0;
+  border-radius: 10px;
+  background: #FFFFFF;
+}
+
+.publication-year-group:nth-of-type(odd) {
+  background: #F1F7FB;
 }
 
 .year-heading {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 0 0 13px;
-  margin-bottom: 5px;
-  border-bottom: 1px solid #C9D7E2;
+  padding: 0 0 8px;
+  margin-bottom: 2px;
+  border-bottom: none;
 }
 
 .year-heading > span:first-child {
@@ -442,10 +449,7 @@ body:has(.publications-page) .navbar .navbar-toggler {
 }
 
 .year-heading::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: #DCE5EC;
+  content: none;
 }
 
 .year-count {
@@ -643,7 +647,8 @@ body:has(.publications-page) .navbar .navbar-toggler {
   }
 
   .publication-year-group {
-    padding-top: 17px;
+    padding: 18px 16px 14px;
+    margin: 14px 0;
   }
 
   .year-heading > span:first-child {
