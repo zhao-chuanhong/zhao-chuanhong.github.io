@@ -487,9 +487,9 @@ body:has(.publications-page) .navbar .navbar-toggler {
   border-bottom: 1px solid #E5EBF0;
 }
 
-/* Give single-paper years a poster size closer to the two-column years. */
+/* Enlarge posters in single-paper years to balance the full-width layout. */
 .publication-grid:has(> .publication-item:only-child) > .publication-item {
-  grid-template-columns: minmax(260px, 320px) minmax(0, 1fr);
+  grid-template-columns: minmax(360px, 40%) minmax(0, 1fr);
   gap: 28px;
 }
 
