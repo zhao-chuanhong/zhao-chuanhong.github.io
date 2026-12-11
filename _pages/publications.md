@@ -31,7 +31,6 @@ nav_order: 2
     <section class="publication-year-group">
       <div class="year-heading">
         <span>2026</span>
-        <span class="year-count">02 PUBLICATIONS</span>
       </div>
 
       <div class="publication-grid">
@@ -85,7 +84,6 @@ nav_order: 2
     <section class="publication-year-group">
       <div class="year-heading">
         <span>2025</span>
-        <span class="year-count">02 PUBLICATIONS</span>
       </div>
 
       <div class="publication-grid">
@@ -139,7 +137,6 @@ nav_order: 2
     <section class="publication-year-group">
       <div class="year-heading">
         <span>2024</span>
-        <span class="year-count">01 PUBLICATION</span>
       </div>
 
       <div class="publication-grid">
@@ -171,7 +168,6 @@ nav_order: 2
     <section class="publication-year-group">
       <div class="year-heading">
         <span>2022</span>
-        <span class="year-count">01 PUBLICATION</span>
       </div>
 
       <div class="publication-grid">
@@ -202,7 +198,6 @@ nav_order: 2
     <section class="publication-year-group">
       <div class="year-heading">
         <span>2021</span>
-        <span class="year-count">01 PUBLICATION</span>
       </div>
 
       <div class="publication-grid">
@@ -233,7 +228,6 @@ nav_order: 2
     <section class="publication-year-group">
       <div class="year-heading">
         <span>2020</span>
-        <span class="year-count">01 PUBLICATION</span>
       </div>
 
       <div class="publication-grid">
