@@ -1151,7 +1151,7 @@ body:has(.home-hero) .post-header {
 
         <img
           class="teaching-qr-image"
-          src="{{ '/assets/img/wechat_qr.png' | relative_url }}"
+          src="/assets/img/wechat_qr.png"
           alt="WeChat QR code for following Thunderstorm Science"
         >
 
