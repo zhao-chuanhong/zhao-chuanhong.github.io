@@ -2,12 +2,20 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Research projects on thunderstorm microphysics, electrification, and polarimetric radar observations.
 nav: true
 nav_order: 3
 ---
 
 <style>
+/* Remove the default page header and close the gap below navigation */
+body:has(.projects-hero) .post-header {
+  display: none !important;
+}
+
+body:has(.projects-hero) .projects-hero {
+  margin-top: -32px !important;
+}
+
 /* PROJECTS — Editorial academic layout */
 .post-title { display: none; }
 
