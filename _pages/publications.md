@@ -311,6 +311,7 @@ body:has(.publications-page) .navbar .navbar-toggler {
   --line: #DCE5EC;
 
   width: 100vw;
+  margin-top: -32px;
   margin-left: calc(50% - 50vw);
   padding: 0 0 90px;
   background: #FFFFFF;
