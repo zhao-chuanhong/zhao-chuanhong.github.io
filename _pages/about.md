@@ -278,15 +278,35 @@ permalink: /
   background: linear-gradient(90deg, rgba(141, 220, 251, 0.55), transparent);
 }
 
+.home-observation-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid rgba(141, 216, 245, 0.34);
+  border-radius: 5px;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.28);
+  background: #102F4D;
+}
+
+.home-observation-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(120deg,
+      rgba(7, 23, 41, 0.28) 0%,
+      rgba(16, 47, 77, 0.14) 48%,
+      rgba(7, 23, 41, 0.24) 100%);
+}
+
 .home-observation-image {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
+  height: 100%;
   object-fit: cover;
-  border: 1px solid rgba(141, 216, 245, 0.42);
-  border-radius: 5px;
-  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.28);
+  filter: saturate(0.86) brightness(0.88) contrast(1.04);
 }
 
 .home-radar {
@@ -948,11 +968,13 @@ body:has(.home-hero) .post-header {
     <div class="home-observation-label">
       ATMOSPHERIC OBSERVATION
     </div>
-    <img
-      class="home-observation-image"
-      src="/assets/img/atmospheric_observation.jpg"
-      alt="Atmospheric observation and research"
-    >
+    <div class="home-observation-frame">
+      <img
+        class="home-observation-image"
+        src="/assets/img/atmospheric_observation.jpg"
+        alt="Atmospheric observation and research"
+      >
+    </div>
   </div>
 
 </div>
