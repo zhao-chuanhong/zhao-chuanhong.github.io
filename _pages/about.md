@@ -812,9 +812,9 @@ body:has(.home-hero) .post-header {
 
 .teaching-qr-image {
   display: block;
-  width: 88px;
-  height: 88px;
-  flex: 0 0 88px;
+  width: 140px;
+  height: 140px;
+  flex: 0 0 140px;
   object-fit: contain;
   padding: 5px;
   box-sizing: border-box;
@@ -849,9 +849,9 @@ body:has(.home-hero) .post-header {
   }
 
   .teaching-qr-image {
-    width: 72px;
-    height: 72px;
-    flex-basis: 72px;
+    width: 112px;
+    height: 112px;
+    flex-basis: 112px;
   }
 }
 </style>
