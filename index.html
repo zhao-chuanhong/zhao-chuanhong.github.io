@@ -653,14 +653,22 @@
   font-weight: 600;
   letter-spacing: 0.4px;
 }
-/* HOME — Remove Default Page Header and Top Gap */
+/* HOME — Remove the default top spacing below the fixed navbar */
 
-body.fixed-top-nav > .container[role="main"] {
+/* al_folio_core wraps page content in .container.mt-5.
+   Remove that extra top margin only on the homepage. */
+body:has(.home-hero) .container[role="main"].mt-5 {
   margin-top: 0 !important;
+  margin-block-start: 0 !important;
   padding-top: 0 !important;
 }
 
-body.fixed-top-nav > .container[role="main"] > .post > .post-header {
+/* The hero should begin immediately below the fixed navbar. */
+body:has(.home-hero) .home-hero {
+  margin-top: 0 !important;
+}
+
+body:has(.home-hero) .post-header {
   display: none !important;
 }
   /* =========================================
