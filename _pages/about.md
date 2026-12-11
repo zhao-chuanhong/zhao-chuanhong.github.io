@@ -252,8 +252,30 @@ permalink: /
   position: relative;
   min-height: 320px;
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: stretch;
   justify-content: center;
+  gap: 18px;
+}
+
+.home-observation-label {
+  color: #8DDCFB;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 1.5;
+  padding-left: 2px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.home-observation-label::after {
+  content: "";
+  display: block;
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, rgba(141, 220, 251, 0.55), transparent);
 }
 
 .home-observation-image {
@@ -262,7 +284,7 @@ permalink: /
   aspect-ratio: 16 / 9;
   height: auto;
   object-fit: cover;
-  border: 1px solid rgba(141, 216, 245, 0.38);
+  border: 1px solid rgba(141, 216, 245, 0.42);
   border-radius: 5px;
   box-shadow: 0 22px 55px rgba(0, 0, 0, 0.28);
 }
@@ -923,6 +945,9 @@ body:has(.home-hero) .post-header {
   </div>
 
   <div class="home-hero-visual">
+    <div class="home-observation-label">
+      ATMOSPHERIC OBSERVATION
+    </div>
     <img
       class="home-observation-image"
       src="/assets/img/atmospheric_observation.jpg"
