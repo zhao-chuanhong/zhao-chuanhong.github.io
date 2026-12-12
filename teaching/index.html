@@ -93,6 +93,13 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 
 .teaching-section { margin: 0 0 78px; }
+.teaching-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr);
+  gap: clamp(42px, 6vw, 88px);
+  align-items: start;
+}
+.teaching-text-column { min-width: 0; }
 .section-index {
   color: #1683B8;
   font-size: 12px;
@@ -121,7 +128,9 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 .teaching-statement:last-of-type { margin-bottom: 0; }
 
-.courses-block { margin-top: 42px; }
+.courses-block { margin-top: 0; min-width: 0; }
+.courses-block .course-list { grid-template-columns: 1fr; }
+.courses-block .course-list li { min-height: 54px; }
 .subsection-label {
   color: #1683B8;
   font-size: 11px;
@@ -167,8 +176,8 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 .outreach-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 190px;
-  gap: clamp(42px, 7vw, 105px);
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 1fr);
+  gap: clamp(30px, 5vw, 72px);
   align-items: center;
 }
 .outreach-copy { max-width: 900px; }
@@ -180,9 +189,11 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 .outreach-copy p:last-child { margin-bottom: 0; }
 .outreach-qr {
+  justify-self: center;
+  width: 190px;
   text-align: center;
-  padding-left: 25px;
-  border-left: 1px solid #D8E5ED;
+  padding: 0;
+  border-left: 0;
 }
 .outreach-qr img {
   display: block;
@@ -253,8 +264,8 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .teaching-page { padding-left: 30px; padding-right: 30px; }
   .teaching-hero { padding: 52px 30px; }
   .teaching-hero::after { right: -70px; opacity: .5; }
-  .outreach-intro { grid-template-columns: minmax(0, 1fr) 165px; gap: 28px; }
-  .outreach-qr { padding-left: 18px; }
+  .teaching-content-grid { grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr); gap: 28px; }
+  .outreach-intro { grid-template-columns: minmax(0, 1fr) minmax(210px, .8fr); gap: 28px; }
   .outreach-qr img { width: 118px; height: 118px; }
   .topic-item { grid-template-columns: 150px minmax(0, 1fr); gap: 20px; }
 }
@@ -264,6 +275,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .teaching-hero h1 { font-size: 38px; }
   .teaching-hero p, .teaching-statement, .outreach-copy p { font-size: 14px; }
   .teaching-section { margin-bottom: 55px; }
+  .teaching-content-grid { grid-template-columns: 1fr; gap: 30px; }
   .section-title { font-size: 27px; }
   .teaching-statement { line-height: 1.9; }
   .course-list { grid-template-columns: 1fr; }
@@ -287,7 +299,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .selected-topics-heading { display: block; }
   .selected-topics-heading .subsection-label { margin-bottom: 8px; }
 }
-</style> <div class="teaching-page"> <section class="teaching-hero"> <div class="teaching-kicker">TEACHING · SCIENCE OUTREACH</div> <h1>Teaching &amp; Outreach</h1> <p> Connecting atmospheric physics with modern observations, and bringing the science of thunderstorms to a wider community. </p> </section> <section class="teaching-section"> <div class="section-heading"> <div class="section-index">01 / TEACHING</div> <h2 class="section-title">From Physical Concepts to Observational Evidence</h2> </div> <p class="teaching-statement"> My teaching connects atmospheric physics with modern observational techniques. By integrating radar and lightning observations into the classroom, I guide students from fundamental physical concepts to data analysis, scientific interpretation, and the presentation of research findings. </p> <p class="teaching-statement"> Particular emphasis is placed on understanding measurement principles, recognizing observational limitations, and evaluating physical explanations against observational evidence. My goal is to help students develop not only a sound understanding of atmospheric processes, but also the analytical skills needed to investigate real atmospheric phenomena. </p> <div class="courses-block"> <div class="subsection-label">COURSES TAUGHT</div> <ul class="course-list"> <li>Cloud and Precipitation Physics</li> <li>Fundamentals of Atmospheric Electricity</li> <li>Satellite Meteorology</li> <li>Atmospheric Observation</li> <li>Radar Meteorology</li> <li>Advanced Atmospheric Physics</li> </ul> </div> </section> <section class="teaching-section outreach-section"> <div class="section-heading"> <div class="section-index">02 / SCIENCE OUTREACH</div> <h2 class="section-title">Sharing the Science of Thunderstorms</h2> </div> <div class="outreach-intro"> <div class="outreach-copy"> <p> Through <strong>Thunderstorm Science (雷暴圈)</strong>, my Chinese-language science communication platform, I share insights into thunderstorm physics, radar observations, and atmospheric electricity. </p> <p> One of its featured series, <em>Classic Rereading</em>, revisits influential scientific studies and historical field experiments, exploring how observational evidence has shaped our understanding of thunderstorms and what questions remain unresolved. </p> <p> By connecting original scientific evidence with contemporary research and teaching, the platform encourages readers to engage with atmospheric science beyond simplified explanations, while retaining the scientific terminology and references needed to explore the literature further. </p> </div> <aside class="outreach-qr"> <img src="/assets/img/wechat_qr.png" alt="Thunderstorm Science WeChat QR code"> <div> <div class="outreach-qr-label">Thunderstorm Science</div> <div class="outreach-qr-note">Follow the WeChat public account</div> </div> </aside> </div> <div class="selected-topics"> <div class="selected-topics-heading"> <div class="subsection-label">FEATURED CONTENT</div> <h3>Selected Topics</h3> </div> <div class="topic-list"> <article class="topic-item"> <div class="topic-category">CLASSIC REREADING</div> <div> <h4>Revisiting Williams (1989): The Tripole Charge Structure</h4> <p> How observations and ice-phase microphysics helped shape the conceptual understanding of thunderstorm charge structures. </p> </div> </article> <article class="topic-item"> <div class="topic-category">THUNDERSTORM PHYSICS</div> <div> <h4>Why Do Thunderstorms Develop in Three Stages?</h4> <p> An introduction to the stages of thunderstorm development and the physical processes that characterize each stage. </p> </div> </article> </div> </div> </section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Chuanhong Zhao. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
+</style> <div class="teaching-page"> <section class="teaching-hero"> <div class="teaching-kicker">TEACHING · SCIENCE OUTREACH</div> <h1>Teaching &amp; Outreach</h1> <p> Connecting atmospheric physics with modern observations, and bringing the science of thunderstorms to a wider community. </p> </section> <section class="teaching-section"> <div class="teaching-content-grid"> <div class="teaching-text-column"> <div class="section-heading"> <div class="section-index">01 / TEACHING</div> <h2 class="section-title">From Physical Concepts to Observational Evidence</h2> </div> <p class="teaching-statement"> My teaching connects atmospheric physics with modern observational techniques. By integrating radar and lightning observations into the classroom, I guide students from fundamental physical concepts to data analysis, scientific interpretation, and the presentation of research findings. </p> <p class="teaching-statement"> Particular emphasis is placed on understanding measurement principles, recognizing observational limitations, and evaluating physical explanations against observational evidence. My goal is to help students develop not only a sound understanding of atmospheric processes, but also the analytical skills needed to investigate real atmospheric phenomena. </p> </div> <aside class="courses-block"> <div class="subsection-label">COURSES TAUGHT</div> <ul class="course-list"> <li>Cloud and Precipitation Physics</li> <li>Fundamentals of Atmospheric Electricity</li> <li>Satellite Meteorology</li> <li>Atmospheric Observation</li> <li>Radar Meteorology</li> <li>Advanced Atmospheric Physics</li> </ul> </aside> </div> </section> <section class="teaching-section outreach-section"> <div class="section-heading"> <div class="section-index">02 / SCIENCE OUTREACH</div> <h2 class="section-title">Sharing the Science of Thunderstorms</h2> </div> <div class="outreach-intro"> <div class="outreach-copy"> <p> Through <strong>Thunderstorm Science (雷暴圈)</strong>, my Chinese-language science communication platform, I share insights into thunderstorm physics, radar observations, and atmospheric electricity. </p> <p> One of its featured series, <em>Classic Rereading</em>, revisits influential scientific studies and historical field experiments, exploring how observational evidence has shaped our understanding of thunderstorms and what questions remain unresolved. </p> <p> By connecting original scientific evidence with contemporary research and teaching, the platform encourages readers to engage with atmospheric science beyond simplified explanations, while retaining the scientific terminology and references needed to explore the literature further. </p> </div> <aside class="outreach-qr"> <img src="/assets/img/wechat_qr.png" alt="Thunderstorm Science WeChat QR code"> <div> <div class="outreach-qr-label">Thunderstorm Science</div> <div class="outreach-qr-note">Follow the WeChat public account</div> </div> </aside> </div> <div class="selected-topics"> <div class="selected-topics-heading"> <div class="subsection-label">FEATURED CONTENT</div> <h3>Selected Topics</h3> </div> <div class="topic-list"> <article class="topic-item"> <div class="topic-category">CLASSIC REREADING</div> <div> <h4>Revisiting Williams (1989): The Tripole Charge Structure</h4> <p> How observations and ice-phase microphysics helped shape the conceptual understanding of thunderstorm charge structures. </p> </div> </article> <article class="topic-item"> <div class="topic-category">THUNDERSTORM PHYSICS</div> <div> <h4>Why Do Thunderstorms Develop in Three Stages?</h4> <p> An introduction to the stages of thunderstorm development and the physical processes that characterize each stage. </p> </div> </article> </div> </div> </section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Chuanhong Zhao. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
