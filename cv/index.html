@@ -97,8 +97,8 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-layout {
   display: grid;
-  grid-template-columns: minmax(220px, .72fr) minmax(0, 1.8fr);
-  gap: clamp(38px, 6vw, 88px);
+  grid-template-columns: minmax(220px, 21vw) minmax(0, 1fr);
+  gap: clamp(32px, 3.8vw, 58px);
   align-items: start;
 }
 
@@ -179,6 +179,10 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-timeline-item {
   position: relative;
+  display: grid;
+  grid-template-columns: minmax(175px, 0.42fr) minmax(0, 1fr);
+  column-gap: 28px;
+  align-items: baseline;
   padding: 0 0 29px;
 }
 
@@ -202,7 +206,7 @@ body:has(.cv-hero) .cv-hero {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.2px;
-  margin-bottom: 7px;
+  margin-bottom: 0;
 }
 
 .cv-timeline-item h3 {
@@ -311,6 +315,10 @@ body:has(.cv-hero) .cv-hero {
     gap: 42px;
   }
   .cv-sidebar { position: static; }
+  .cv-timeline-item {
+    grid-template-columns: minmax(145px, 0.4fr) minmax(0, 1fr);
+    column-gap: 20px;
+  }
 }
 
 @media (max-width: 560px) {
@@ -323,6 +331,10 @@ body:has(.cv-hero) .cv-hero {
   .cv-hero p { font-size: 14px; }
   .cv-main-section { margin-bottom: 45px; }
   .cv-main-section h2 { font-size: 25px; }
+  .cv-timeline-item {
+    display: block;
+  }
+  .cv-timeline-date { margin-bottom: 7px; }
   .cv-methods { grid-template-columns: 1fr; }
   .cv-contact { padding: 30px 24px; }
   .cv-honor { grid-template-columns: 43px minmax(0, 1fr); }
