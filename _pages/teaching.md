@@ -8,15 +8,9 @@ nav_order: 5
 ---
 
 <style>
-/* TEACHING & OUTREACH — editorial academic page */
-body:has(.teaching-hero) .post-header {
-  display: none !important;
-}
-
-body:has(.teaching-hero) .teaching-hero {
-  margin-top: -32px !important;
-}
-
+/* TEACHING & OUTREACH — editorial academic layout */
+body:has(.teaching-hero) .post-header { display: none !important; }
+body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 .post-title { display: none; }
 
 .navbar {
@@ -25,27 +19,14 @@ body:has(.teaching-hero) .teaching-hero {
   box-shadow: none !important;
 }
 .navbar .navbar-brand,
-.navbar .navbar-nav .nav-link {
-  color: #D7E8F2 !important;
-  transition: color 0.2s ease;
-}
+.navbar .navbar-nav .nav-link { color: #D7E8F2 !important; }
 .navbar .navbar-nav .nav-link:hover,
-.navbar .navbar-nav .nav-link.active {
-  color: #70D8F5 !important;
-}
-.navbar .navbar-toggler {
-  border-color: rgba(255, 255, 255, 0.3) !important;
-}
+.navbar .navbar-nav .nav-link.active { color: #70D8F5 !important; }
+.navbar .navbar-toggler { border-color: rgba(255,255,255,.3) !important; }
 .navbar .navbar-toggler-icon { filter: invert(1); }
-.navbar .dropdown-menu {
-  background-color: #102C46;
-  border: 1px solid rgba(125, 211, 252, 0.2);
-}
+.navbar .dropdown-menu { background: #102C46; border: 1px solid rgba(125,211,252,.2); }
 .navbar .dropdown-item { color: #D7E8F2; }
-.navbar .dropdown-item:hover {
-  color: #70D8F5;
-  background-color: #183D5B;
-}
+.navbar .dropdown-item:hover { color: #70D8F5; background: #183D5B; }
 
 .teaching-page {
   width: 100vw;
@@ -66,37 +47,35 @@ body:has(.teaching-hero) .teaching-hero {
   width: 100vw;
   box-sizing: border-box;
   overflow: hidden;
-  margin: -32px 0 70px;
+  margin: -32px 0 72px;
   padding: 72px clamp(48px, 9vw, 150px) 68px;
   color: #fff;
   background:
-    radial-gradient(ellipse at 88% 35%, rgba(35, 143, 184, .28), transparent 42%),
+    radial-gradient(ellipse at 88% 35%, rgba(35,143,184,.28), transparent 42%),
     linear-gradient(120deg, #071729, #102F4D 68%, #0B253D);
 }
-
 .teaching-hero::after {
   content: "";
   position: absolute;
-  right: 8%;
+  right: 9%;
   top: 50%;
-  width: 220px;
-  height: 220px;
-  border: 1px solid rgba(141, 220, 251, .15);
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(141,220,251,.13);
   border-radius: 50%;
   transform: translateY(-50%);
-  box-shadow: 0 0 0 28px rgba(141, 220, 251, .025), 0 0 0 58px rgba(141, 220, 251, .02);
+  box-shadow: 0 0 0 28px rgba(141,220,251,.022), 0 0 0 58px rgba(141,220,251,.016);
   pointer-events: none;
 }
-
-.teaching-kicker,
-.teaching-section-kicker {
+.teaching-kicker {
+  position: relative;
+  z-index: 1;
   color: #78D7F5;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 3px;
-  margin-bottom: 18px;
+  margin-bottom: 19px;
 }
-
 .teaching-hero h1 {
   position: relative;
   z-index: 1;
@@ -106,7 +85,6 @@ body:has(.teaching-hero) .teaching-hero {
   letter-spacing: -1.5px;
   margin: 0 0 18px;
 }
-
 .teaching-hero p {
   position: relative;
   z-index: 1;
@@ -117,184 +95,157 @@ body:has(.teaching-hero) .teaching-hero {
   margin: 0;
 }
 
-.teaching-section {
-  margin: 0 0 76px;
-}
-
-.teaching-section-heading {
-  display: flex;
-  align-items: baseline;
-  gap: 22px;
-  margin-bottom: 30px;
-}
-
-.teaching-section-heading .teaching-section-kicker {
-  flex: 0 0 auto;
-  margin: 0;
+.teaching-section { margin: 0 0 78px; }
+.section-index {
   color: #1683B8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.6px;
+  margin-bottom: 12px;
 }
-
-.teaching-section-heading h2 {
+.section-title {
   color: #123B60;
-  font-size: 31px;
+  font-size: 32px;
+  line-height: 1.3;
   font-weight: 700;
   margin: 0;
 }
+.section-heading {
+  padding-bottom: 22px;
+  border-bottom: 1px solid #D8E5ED;
+  margin-bottom: 28px;
+}
+.teaching-statement {
+  max-width: 1050px;
+  color: #40546A;
+  font-size: 17px;
+  line-height: 2;
+  margin: 0 0 17px;
+}
+.teaching-statement:last-of-type { margin-bottom: 0; }
 
-.teaching-intro-grid {
+.courses-block { margin-top: 42px; }
+.subsection-label {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  margin-bottom: 13px;
+}
+.course-list {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr);
-  gap: clamp(42px, 7vw, 105px);
-  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(35px, 7vw, 100px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #D8E5ED;
+}
+.course-list li {
+  position: relative;
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  padding: 12px 10px 12px 24px;
+  color: #294B67;
+  font-size: 15px;
+  line-height: 1.6;
+  border-bottom: 1px solid #D8E5ED;
+}
+.course-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #1683B8;
+  transform: translateY(-50%);
 }
 
-.teaching-copy p,
+.outreach-section {
+  padding-top: 58px;
+  border-top: 1px solid #C9DCE8;
+}
+.outreach-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 190px;
+  gap: clamp(42px, 7vw, 105px);
+  align-items: center;
+}
+.outreach-copy { max-width: 900px; }
 .outreach-copy p {
   color: #40546A;
   font-size: 16px;
   line-height: 2;
-  margin: 0 0 18px;
+  margin: 0 0 17px;
 }
-
-.teaching-copy p:last-child,
 .outreach-copy p:last-child { margin-bottom: 0; }
-
-.teaching-courses {
-  padding: 27px 30px 25px;
-  background: #F0F5F8;
-  border-top: 3px solid #1683B8;
-}
-
-.teaching-courses-label {
-  color: #1683B8;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 16px;
-}
-
-.teaching-course-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0 22px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.teaching-course-list li {
-  position: relative;
-  color: #294B67;
-  font-size: 14px;
-  line-height: 1.65;
-  padding: 12px 0 12px 16px;
-  border-bottom: 1px solid #D9E4EB;
-}
-
-.teaching-course-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 20px;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #1683B8;
-}
-
-.outreach-section {
-  padding: 54px 0 0;
-  border-top: 1px solid #D8E5ED;
-}
-
-.outreach-intro-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 250px;
-  gap: clamp(36px, 6vw, 90px);
-  align-items: center;
-}
-
-.outreach-copy {
-  max-width: 850px;
-}
-
 .outreach-qr {
   text-align: center;
-  padding: 22px 20px 18px;
-  background: #F0F5F8;
-  border: 1px solid #DCE8EF;
-  border-top: 3px solid #1683B8;
+  padding-left: 25px;
+  border-left: 1px solid #D8E5ED;
 }
-
 .outreach-qr img {
   display: block;
-  width: 142px;
-  height: 142px;
+  width: 132px;
+  height: 132px;
   object-fit: contain;
-  margin: 0 auto 13px;
+  margin: 0 auto 12px;
   background: #fff;
 }
-
 .outreach-qr-label {
   color: #123B60;
   font-size: 13px;
   font-weight: 700;
-  margin-bottom: 4px;
+  line-height: 1.5;
 }
-
 .outreach-qr-note {
   color: #718497;
   font-size: 11px;
   line-height: 1.6;
+  margin-top: 3px;
 }
 
-.outreach-stories {
-  margin-top: 52px;
+.selected-topics { margin-top: 52px; }
+.selected-topics-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-bottom: 15px;
 }
-
-.outreach-stories-heading {
+.selected-topics-heading .subsection-label { margin: 0; }
+.selected-topics-heading h3 {
   color: #123B60;
   font-size: 21px;
   font-weight: 700;
-  margin: 0 0 21px;
+  margin: 0;
 }
-
-.outreach-story-grid {
+.topic-list { border-top: 1px solid #D8E5ED; }
+.topic-item {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: 185px minmax(0, 1fr);
+  gap: 28px;
+  padding: 23px 0 25px;
+  border-bottom: 1px solid #D8E5ED;
 }
-
-.outreach-story {
-  min-height: 190px;
-  padding: 27px 29px;
-  background: #fff;
-  border: 1px solid #D8E5EE;
-  border-top: 3px solid #1683B8;
-  transition: transform .22s ease, box-shadow .22s ease;
-}
-
-.outreach-story:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 26px rgba(20, 65, 100, .08);
-}
-
-.outreach-story-label {
+.topic-category {
   color: #1683B8;
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 13px;
+  letter-spacing: 1.8px;
+  line-height: 1.7;
+  padding-top: 4px;
 }
-
-.outreach-story h3 {
+.topic-item h4 {
   color: #123B60;
   font-size: 19px;
   line-height: 1.5;
-  margin: 0 0 10px;
+  font-weight: 700;
+  margin: 0 0 7px;
 }
-
-.outreach-story p {
+.topic-item p {
   color: #60758A;
   font-size: 14px;
   line-height: 1.8;
@@ -302,63 +253,42 @@ body:has(.teaching-hero) .teaching-hero {
 }
 
 @media (max-width: 850px) {
-  .teaching-page {
-    padding-left: 30px;
-    padding-right: 30px;
-  }
-  .teaching-hero {
-    padding: 52px 30px;
-  }
-  .teaching-hero::after {
-    right: -70px;
-    opacity: .5;
-  }
-  .teaching-intro-grid {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-  .outreach-intro-grid {
-    grid-template-columns: minmax(0, 1fr) 210px;
-    gap: 28px;
-  }
-  .outreach-qr img {
-    width: 125px;
-    height: 125px;
-  }
+  .teaching-page { padding-left: 30px; padding-right: 30px; }
+  .teaching-hero { padding: 52px 30px; }
+  .teaching-hero::after { right: -70px; opacity: .5; }
+  .outreach-intro { grid-template-columns: minmax(0, 1fr) 165px; gap: 28px; }
+  .outreach-qr { padding-left: 18px; }
+  .outreach-qr img { width: 118px; height: 118px; }
+  .topic-item { grid-template-columns: 150px minmax(0, 1fr); gap: 20px; }
 }
-
 @media (max-width: 560px) {
-  .teaching-page {
-    padding-left: 21px;
-    padding-right: 21px;
-    padding-bottom: 52px;
-  }
-  .teaching-hero {
-    padding: 43px 22px;
-    margin-bottom: 48px;
-  }
+  .teaching-page { padding-left: 21px; padding-right: 21px; padding-bottom: 52px; }
+  .teaching-hero { padding: 43px 22px; margin-bottom: 50px; }
   .teaching-hero h1 { font-size: 38px; }
-  .teaching-hero p,
-  .teaching-copy p,
-  .outreach-copy p { font-size: 14px; }
-  .teaching-section { margin-bottom: 54px; }
-  .teaching-section-heading {
-    display: block;
-    margin-bottom: 22px;
-  }
-  .teaching-section-heading .teaching-section-kicker {
-    margin-bottom: 9px;
-  }
-  .teaching-section-heading h2 { font-size: 27px; }
-  .teaching-courses { padding: 23px 21px; }
-  .teaching-course-list { grid-template-columns: 1fr; }
-  .outreach-intro-grid { grid-template-columns: 1fr; }
+  .teaching-hero p, .teaching-statement, .outreach-copy p { font-size: 14px; }
+  .teaching-section { margin-bottom: 55px; }
+  .section-title { font-size: 27px; }
+  .teaching-statement { line-height: 1.9; }
+  .course-list { grid-template-columns: 1fr; }
+  .course-list li { min-height: 51px; }
+  .outreach-section { padding-top: 42px; }
+  .outreach-intro { grid-template-columns: 1fr; gap: 28px; }
   .outreach-qr {
-    width: min(100%, 250px);
-    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 17px;
+    text-align: left;
+    padding: 18px 0 0;
+    border-left: 0;
+    border-top: 1px solid #D8E5ED;
   }
-  .outreach-story-grid { grid-template-columns: 1fr; }
-  .outreach-story { min-height: 0; }
+  .outreach-qr img { width: 92px; height: 92px; margin: 0; }
+  .topic-item { grid-template-columns: 1fr; gap: 6px; padding: 19px 0 21px; }
+  .topic-item h4 { font-size: 17px; }
+  .selected-topics-heading { display: block; }
+  .selected-topics-heading .subsection-label { margin-bottom: 8px; }
 }
 </style>
 
@@ -374,51 +304,47 @@ body:has(.teaching-hero) .teaching-hero {
   </section>
 
   <section class="teaching-section">
-    <div class="teaching-section-heading">
-      <div class="teaching-section-kicker">01 / TEACHING</div>
-      <h2>From Physical Concepts to Observational Evidence</h2>
+    <div class="section-heading">
+      <div class="section-index">01 / TEACHING</div>
+      <h2 class="section-title">From Physical Concepts to Observational Evidence</h2>
     </div>
 
-    <div class="teaching-intro-grid">
-      <div class="teaching-copy">
-        <p>
-          My teaching connects atmospheric physics with modern observational
-          techniques. By integrating radar and lightning observations into the
-          classroom, I guide students from fundamental physical concepts to data
-          analysis, scientific interpretation, and the presentation of research
-          findings.
-        </p>
-        <p>
-          Particular emphasis is placed on understanding measurement principles,
-          recognizing observational limitations, and evaluating physical
-          explanations against observational evidence. My goal is to help
-          students develop not only a sound understanding of atmospheric
-          processes, but also the analytical skills needed to investigate real
-          atmospheric phenomena.
-        </p>
-      </div>
+    <p class="teaching-statement">
+      My teaching connects atmospheric physics with modern observational
+      techniques. By integrating radar and lightning observations into the
+      classroom, I guide students from fundamental physical concepts to data
+      analysis, scientific interpretation, and the presentation of research
+      findings.
+    </p>
+    <p class="teaching-statement">
+      Particular emphasis is placed on understanding measurement principles,
+      recognizing observational limitations, and evaluating physical
+      explanations against observational evidence. My goal is to help
+      students develop not only a sound understanding of atmospheric
+      processes, but also the analytical skills needed to investigate real
+      atmospheric phenomena.
+    </p>
 
-      <aside class="teaching-courses">
-        <div class="teaching-courses-label">COURSES TAUGHT</div>
-        <ul class="teaching-course-list">
-          <li>Cloud and Precipitation Physics</li>
-          <li>Fundamentals of Atmospheric Electricity</li>
-          <li>Satellite Meteorology</li>
-          <li>Atmospheric Observation</li>
-          <li>Radar Meteorology</li>
-          <li>Advanced Atmospheric Physics</li>
-        </ul>
-      </aside>
+    <div class="courses-block">
+      <div class="subsection-label">COURSES TAUGHT</div>
+      <ul class="course-list">
+        <li>Cloud and Precipitation Physics</li>
+        <li>Fundamentals of Atmospheric Electricity</li>
+        <li>Satellite Meteorology</li>
+        <li>Atmospheric Observation</li>
+        <li>Radar Meteorology</li>
+        <li>Advanced Atmospheric Physics</li>
+      </ul>
     </div>
   </section>
 
   <section class="teaching-section outreach-section">
-    <div class="teaching-section-heading">
-      <div class="teaching-section-kicker">02 / SCIENCE OUTREACH</div>
-      <h2>Sharing the Science of Thunderstorms</h2>
+    <div class="section-heading">
+      <div class="section-index">02 / SCIENCE OUTREACH</div>
+      <h2 class="section-title">Sharing the Science of Thunderstorms</h2>
     </div>
 
-    <div class="outreach-intro-grid">
+    <div class="outreach-intro">
       <div class="outreach-copy">
         <p>
           Through <strong>Thunderstorm Science (雷暴圈)</strong>, my
@@ -443,31 +369,40 @@ body:has(.teaching-hero) .teaching-hero {
 
       <aside class="outreach-qr">
         <img src="/assets/img/wechat_qr.png" alt="Thunderstorm Science WeChat QR code">
-        <div class="outreach-qr-label">Thunderstorm Science</div>
-        <div class="outreach-qr-note">Follow the WeChat public account</div>
+        <div>
+          <div class="outreach-qr-label">Thunderstorm Science</div>
+          <div class="outreach-qr-note">Follow the WeChat public account</div>
+        </div>
       </aside>
     </div>
 
-    <div class="outreach-stories">
-      <h3 class="outreach-stories-heading">Selected Topics</h3>
-      <div class="outreach-story-grid">
+    <div class="selected-topics">
+      <div class="selected-topics-heading">
+        <div class="subsection-label">FEATURED CONTENT</div>
+        <h3>Selected Topics</h3>
+      </div>
+      <div class="topic-list">
 
-        <article class="outreach-story">
-          <div class="outreach-story-label">CLASSIC REREADING</div>
-          <h3>Revisiting Williams (1989): The Tripole Charge Structure</h3>
-          <p>
-            How observations and ice-phase microphysics helped shape the
-            conceptual understanding of thunderstorm charge structures.
-          </p>
+        <article class="topic-item">
+          <div class="topic-category">CLASSIC REREADING</div>
+          <div>
+            <h4>Revisiting Williams (1989): The Tripole Charge Structure</h4>
+            <p>
+              How observations and ice-phase microphysics helped shape the
+              conceptual understanding of thunderstorm charge structures.
+            </p>
+          </div>
         </article>
 
-        <article class="outreach-story">
-          <div class="outreach-story-label">THUNDERSTORM PHYSICS</div>
-          <h3>Why Do Thunderstorms Develop in Three Stages?</h3>
-          <p>
-            An introduction to the stages of thunderstorm development and the
-            physical processes that characterize each stage.
-          </p>
+        <article class="topic-item">
+          <div class="topic-category">THUNDERSTORM PHYSICS</div>
+          <div>
+            <h4>Why Do Thunderstorms Develop in Three Stages?</h4>
+            <p>
+              An introduction to the stages of thunderstorm development and the
+              physical processes that characterize each stage.
+            </p>
+          </div>
         </article>
 
       </div>
