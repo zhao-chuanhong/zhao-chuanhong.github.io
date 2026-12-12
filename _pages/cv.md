@@ -388,11 +388,16 @@ body:has(.cv-hero) .cv-hero {
 }
 
 .cv-contact {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  box-sizing: border-box;
   margin-top: 12px;
-  padding: 38px 40px;
+  padding: 38px clamp(75px, 10vw, 170px);
   color: #fff;
   background:
-    radial-gradient(ellipse at 90% 15%, rgba(35, 143, 184, .24), transparent 42%),
+    radial-gradient(ellipse at 88% 35%, rgba(35, 143, 184, .28), transparent 42%),
     linear-gradient(120deg, #071729, #102F4D 68%, #0B253D);
 }
 
@@ -429,6 +434,10 @@ body:has(.cv-hero) .cv-hero {
     padding: 50px 30px;
     margin-bottom: 50px;
   }
+  .cv-contact {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
   .cv-layout {
     grid-template-columns: 1fr;
     gap: 42px;
@@ -461,6 +470,10 @@ body:has(.cv-hero) .cv-hero {
     padding-bottom: 48px;
   }
   .cv-hero { padding: 42px 22px; }
+  .cv-contact {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
   .cv-hero p { font-size: 14px; }
   .cv-main-section { margin-bottom: 45px; }
   .cv-main-section h2 { font-size: 25px; }
@@ -611,7 +624,23 @@ body:has(.cv-hero) .cv-hero {
       </section>
 
       <section class="cv-main-section">
-        <div class="cv-section-kicker">04 / RECOGNITION</div>
+        <div class="cv-section-kicker">04 / TECHNICAL EXPERTISE</div>
+        <h2>Research Methods</h2>
+        <div class="cv-methods">
+          <div class="cv-method">Polarimetric Radar Analysis</div>
+          <div class="cv-method">Rapid-Update Phased-Array Radar Observations</div>
+          <div class="cv-method">Joint Radar–Lightning Analysis</div>
+          <div class="cv-method">Hydrometeor Identification</div>
+          <div class="cv-method">Three-Dimensional Polarimetric Column Characterization</div>
+          <div class="cv-method">MATLAB-Based Scientific Data Analysis and Visualization</div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+      <section class="cv-main-section">
+        <div class="cv-section-kicker">05 / RECOGNITION</div>
         <h2>Selected Honors</h2>
         <div class="cv-honors">
           <div class="cv-honor">
@@ -628,22 +657,6 @@ body:has(.cv-hero) .cv-hero {
           </div>
         </div>
       </section>
-
-      <section class="cv-main-section">
-        <div class="cv-section-kicker">05 / TECHNICAL EXPERTISE</div>
-        <h2>Research Methods</h2>
-        <div class="cv-methods">
-          <div class="cv-method">Polarimetric Radar Analysis</div>
-          <div class="cv-method">Rapid-Update Phased-Array Radar Observations</div>
-          <div class="cv-method">Joint Radar–Lightning Analysis</div>
-          <div class="cv-method">Hydrometeor Identification</div>
-          <div class="cv-method">Three-Dimensional Polarimetric Column Characterization</div>
-          <div class="cv-method">MATLAB-Based Scientific Data Analysis and Visualization</div>
-        </div>
-      </section>
-
-    </main>
-  </div>
 
   <section class="cv-contact">
     <div class="cv-section-kicker">ACADEMIC INQUIRIES · COLLABORATION</div>
