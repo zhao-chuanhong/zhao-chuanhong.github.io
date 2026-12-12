@@ -96,6 +96,13 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 
 .teaching-section { margin: 0 0 78px; }
+.teaching-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr);
+  gap: clamp(42px, 6vw, 88px);
+  align-items: start;
+}
+.teaching-text-column { min-width: 0; }
 .section-index {
   color: #1683B8;
   font-size: 12px;
@@ -124,7 +131,9 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 .teaching-statement:last-of-type { margin-bottom: 0; }
 
-.courses-block { margin-top: 42px; }
+.courses-block { margin-top: 0; min-width: 0; }
+.courses-block .course-list { grid-template-columns: 1fr; }
+.courses-block .course-list li { min-height: 54px; }
 .subsection-label {
   color: #1683B8;
   font-size: 11px;
@@ -170,8 +179,8 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 .outreach-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 190px;
-  gap: clamp(42px, 7vw, 105px);
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 1fr);
+  gap: clamp(30px, 5vw, 72px);
   align-items: center;
 }
 .outreach-copy { max-width: 900px; }
@@ -183,9 +192,11 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 .outreach-copy p:last-child { margin-bottom: 0; }
 .outreach-qr {
+  justify-self: center;
+  width: 190px;
   text-align: center;
-  padding-left: 25px;
-  border-left: 1px solid #D8E5ED;
+  padding: 0;
+  border-left: 0;
 }
 .outreach-qr img {
   display: block;
@@ -256,8 +267,8 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .teaching-page { padding-left: 30px; padding-right: 30px; }
   .teaching-hero { padding: 52px 30px; }
   .teaching-hero::after { right: -70px; opacity: .5; }
-  .outreach-intro { grid-template-columns: minmax(0, 1fr) 165px; gap: 28px; }
-  .outreach-qr { padding-left: 18px; }
+  .teaching-content-grid { grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr); gap: 28px; }
+  .outreach-intro { grid-template-columns: minmax(0, 1fr) minmax(210px, .8fr); gap: 28px; }
   .outreach-qr img { width: 118px; height: 118px; }
   .topic-item { grid-template-columns: 150px minmax(0, 1fr); gap: 20px; }
 }
@@ -267,6 +278,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .teaching-hero h1 { font-size: 38px; }
   .teaching-hero p, .teaching-statement, .outreach-copy p { font-size: 14px; }
   .teaching-section { margin-bottom: 55px; }
+  .teaching-content-grid { grid-template-columns: 1fr; gap: 30px; }
   .section-title { font-size: 27px; }
   .teaching-statement { line-height: 1.9; }
   .course-list { grid-template-columns: 1fr; }
@@ -304,37 +316,41 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   </section>
 
   <section class="teaching-section">
-    <div class="section-heading">
-      <div class="section-index">01 / TEACHING</div>
-      <h2 class="section-title">From Physical Concepts to Observational Evidence</h2>
-    </div>
+    <div class="teaching-content-grid">
+      <div class="teaching-text-column">
+        <div class="section-heading">
+          <div class="section-index">01 / TEACHING</div>
+          <h2 class="section-title">From Physical Concepts to Observational Evidence</h2>
+        </div>
 
-    <p class="teaching-statement">
-      My teaching connects atmospheric physics with modern observational
-      techniques. By integrating radar and lightning observations into the
-      classroom, I guide students from fundamental physical concepts to data
-      analysis, scientific interpretation, and the presentation of research
-      findings.
-    </p>
-    <p class="teaching-statement">
-      Particular emphasis is placed on understanding measurement principles,
-      recognizing observational limitations, and evaluating physical
-      explanations against observational evidence. My goal is to help
-      students develop not only a sound understanding of atmospheric
-      processes, but also the analytical skills needed to investigate real
-      atmospheric phenomena.
-    </p>
+        <p class="teaching-statement">
+          My teaching connects atmospheric physics with modern observational
+          techniques. By integrating radar and lightning observations into the
+          classroom, I guide students from fundamental physical concepts to data
+          analysis, scientific interpretation, and the presentation of research
+          findings.
+        </p>
+        <p class="teaching-statement">
+          Particular emphasis is placed on understanding measurement principles,
+          recognizing observational limitations, and evaluating physical
+          explanations against observational evidence. My goal is to help
+          students develop not only a sound understanding of atmospheric
+          processes, but also the analytical skills needed to investigate real
+          atmospheric phenomena.
+        </p>
+      </div>
 
-    <div class="courses-block">
-      <div class="subsection-label">COURSES TAUGHT</div>
-      <ul class="course-list">
-        <li>Cloud and Precipitation Physics</li>
-        <li>Fundamentals of Atmospheric Electricity</li>
-        <li>Satellite Meteorology</li>
-        <li>Atmospheric Observation</li>
-        <li>Radar Meteorology</li>
-        <li>Advanced Atmospheric Physics</li>
-      </ul>
+      <aside class="courses-block">
+        <div class="subsection-label">COURSES TAUGHT</div>
+        <ul class="course-list">
+          <li>Cloud and Precipitation Physics</li>
+          <li>Fundamentals of Atmospheric Electricity</li>
+          <li>Satellite Meteorology</li>
+          <li>Atmospheric Observation</li>
+          <li>Radar Meteorology</li>
+          <li>Advanced Atmospheric Physics</li>
+        </ul>
+      </aside>
     </div>
   </section>
 
