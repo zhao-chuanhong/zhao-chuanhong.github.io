@@ -160,6 +160,13 @@ body:has(.cv-hero) .cv-hero {
 }
 .cv-sidebar a:hover { text-decoration: underline; }
 
+.cv-main {
+  width: calc(100% + 64px);
+  margin-left: 32px;
+  margin-right: -64px;
+  min-width: 0;
+}
+
 .cv-main-section {
   margin: 0 0 57px;
 }
@@ -250,20 +257,20 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-methods {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
 }
 
 .cv-method {
-  min-height: 76px;
+  min-height: 62px;
   display: flex;
   align-items: center;
-  padding: 16px 18px;
+  padding: 11px 13px;
   background: #F0F5F8;
   border-left: 2px solid #1683B8;
   color: #40566A;
-  font-size: 13px;
-  line-height: 1.65;
+  font-size: 12px;
+  line-height: 1.55;
 }
 
 .cv-contact {
@@ -311,6 +318,14 @@ body:has(.cv-hero) .cv-hero {
   .cv-layout {
     grid-template-columns: 1fr;
     gap: 42px;
+  }
+  .cv-main {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .cv-methods {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .cv-sidebar { position: static; }
   .cv-timeline-item {
