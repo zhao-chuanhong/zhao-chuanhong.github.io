@@ -116,7 +116,7 @@ body:has(.cv-hero) .cv-hero {
 .cv-sidebar-label,
 .cv-section-kicker {
   color: #1683B8;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 2.2px;
   margin-bottom: 11px;
@@ -124,15 +124,15 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-sidebar h2 {
   color: #123B60;
-  font-size: 24px;
+  font-size: 29px;
   line-height: 1.3;
   margin: 0 0 7px;
 }
 
 .cv-position {
   color: #60758A;
-  font-size: 14px;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.8;
   margin-bottom: 23px;
 }
 
@@ -144,7 +144,7 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-sidebar h3 {
   color: #123B60;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   margin: 0 0 11px;
 }
@@ -152,8 +152,8 @@ body:has(.cv-hero) .cv-hero {
 .cv-sidebar p,
 .cv-sidebar a {
   color: #52677A;
-  font-size: 13px;
-  line-height: 1.85;
+  font-size: 15px;
+  line-height: 1.9;
   overflow-wrap: anywhere;
 }
 
