@@ -1,12 +1,464 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV & Contact
 nav: true
 nav_order: 6
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+description: Chuanhong Zhao studies thunderstorm dynamics, cloud microphysics, electrification, and rainfall using polarimetric radar, phased-array radar, and lightning observations.
 ---
+
+<style>
+/* CV & CONTACT — editorial academic layout */
+body:has(.cv-hero) .post-header {
+  display: none !important;
+}
+
+body:has(.cv-hero) .cv-hero {
+  margin-top: -32px !important;
+}
+
+.post-title { display: none; }
+
+.navbar {
+  background-color: #071729 !important;
+  border-bottom: 1px solid rgba(125, 211, 252, 0.18) !important;
+  box-shadow: none !important;
+}
+.navbar .navbar-brand,
+.navbar .navbar-nav .nav-link {
+  color: #D7E8F2 !important;
+  transition: color 0.2s ease;
+}
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+  color: #70D8F5 !important;
+}
+.navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+.navbar .navbar-toggler-icon { filter: invert(1); }
+.navbar .dropdown-menu {
+  background-color: #102C46;
+  border: 1px solid rgba(125, 211, 252, 0.2);
+}
+.navbar .dropdown-item { color: #D7E8F2; }
+.navbar .dropdown-item:hover {
+  color: #70D8F5;
+  background-color: #183D5B;
+}
+
+.cv-page {
+  width: 100vw;
+  max-width: none;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+  padding: 0 clamp(75px, 10vw, 170px) 78px;
+  color: #40546A;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+.cv-hero {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  box-sizing: border-box;
+  overflow: hidden;
+  margin: -32px 0 66px;
+  padding: 72px clamp(75px, 10vw, 170px) 68px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 88% 35%, rgba(35, 143, 184, .28), transparent 42%),
+    linear-gradient(120deg, #071729, #102F4D 68%, #0B253D);
+}
+
+.cv-kicker {
+  color: #78D7F5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 21px;
+}
+
+.cv-hero h1 {
+  color: #fff !important;
+  font-size: clamp(40px, 4.6vw, 60px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  margin: 0 0 18px;
+}
+
+.cv-hero p {
+  max-width: 760px;
+  color: #D1E2EC;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.cv-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, .72fr) minmax(0, 1.8fr);
+  gap: clamp(38px, 6vw, 88px);
+  align-items: start;
+}
+
+.cv-sidebar {
+  position: sticky;
+  top: 34px;
+  padding: 27px 25px;
+  background: #F0F5F8;
+  border-top: 3px solid #1683B8;
+}
+
+.cv-sidebar-label,
+.cv-section-kicker {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  margin-bottom: 11px;
+}
+
+.cv-sidebar h2 {
+  color: #123B60;
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 7px;
+}
+
+.cv-position {
+  color: #60758A;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 23px;
+}
+
+.cv-sidebar-divider {
+  height: 1px;
+  background: #D7E2EA;
+  margin: 20px 0;
+}
+
+.cv-sidebar h3 {
+  color: #123B60;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 11px;
+}
+
+.cv-sidebar p,
+.cv-sidebar a {
+  color: #52677A;
+  font-size: 13px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.cv-sidebar a {
+  color: #167BA8;
+  text-decoration: none;
+}
+.cv-sidebar a:hover { text-decoration: underline; }
+
+.cv-main-section {
+  margin: 0 0 57px;
+}
+
+.cv-main-section h2 {
+  color: #123B60;
+  font-size: 29px;
+  font-weight: 700;
+  margin: 0 0 25px;
+}
+
+.cv-timeline {
+  border-left: 1px solid #C9D9E4;
+  margin-left: 6px;
+  padding-left: 27px;
+}
+
+.cv-timeline-item {
+  position: relative;
+  padding: 0 0 29px;
+}
+
+.cv-timeline-item:last-child { padding-bottom: 0; }
+
+.cv-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #1683B8;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #1683B8;
+}
+
+.cv-timeline-date {
+  color: #1683B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 7px;
+}
+
+.cv-timeline-item h3 {
+  color: #123B60;
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.cv-timeline-item p {
+  color: #60758A;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.cv-honors {
+  border-top: 1px solid #D7E2EA;
+}
+
+.cv-honor {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #D7E2EA;
+}
+
+.cv-honor-year {
+  color: #1683B8;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cv-honor p {
+  color: #40566A;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.cv-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cv-method {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  padding: 16px 18px;
+  background: #F0F5F8;
+  border-left: 2px solid #1683B8;
+  color: #40566A;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.cv-contact {
+  margin-top: 12px;
+  padding: 38px 40px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 90% 15%, rgba(35, 143, 184, .24), transparent 42%),
+    linear-gradient(120deg, #071729, #102F4D 68%, #0B253D);
+}
+
+.cv-contact .cv-section-kicker { color: #78D7F5; }
+.cv-contact h2 {
+  color: #fff;
+  font-size: 30px;
+  margin: 0 0 10px;
+}
+.cv-contact-intro {
+  color: #C6D8E5;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 23px;
+}
+.cv-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px 28px;
+}
+.cv-contact-links a {
+  color: #8DDCFB;
+  font-size: 14px;
+  text-decoration: none;
+}
+.cv-contact-links a:hover { color: #fff; text-decoration: underline; }
+
+@media (max-width: 850px) {
+  .cv-page {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .cv-hero {
+    padding: 50px 30px;
+    margin-bottom: 50px;
+  }
+  .cv-layout {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .cv-sidebar { position: static; }
+}
+
+@media (max-width: 560px) {
+  .cv-page {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 48px;
+  }
+  .cv-hero { padding: 42px 22px; }
+  .cv-hero p { font-size: 14px; }
+  .cv-main-section { margin-bottom: 45px; }
+  .cv-main-section h2 { font-size: 25px; }
+  .cv-methods { grid-template-columns: 1fr; }
+  .cv-contact { padding: 30px 24px; }
+  .cv-honor { grid-template-columns: 43px minmax(0, 1fr); }
+}
+</style>
+
+<div class="cv-page">
+
+  <section class="cv-hero">
+    <div class="cv-kicker">ACADEMIC PROFILE · CURRICULUM VITAE</div>
+    <h1>Curriculum Vitae</h1>
+    <p>
+      Academic background, research appointments, and professional experience
+      in thunderstorm physics, atmospheric electricity, and radar meteorology.
+    </p>
+  </section>
+
+  <div class="cv-layout">
+
+    <aside class="cv-sidebar">
+      <div class="cv-sidebar-label">ACADEMIC PROFILE</div>
+      <h2>Chuanhong Zhao</h2>
+      <div class="cv-position">
+        Associate Professor<br>
+        School of Atmospheric Sciences<br>
+        Chengdu University of Information Technology, China
+      </div>
+
+      <div class="cv-sidebar-divider"></div>
+
+      <h3>RESEARCH FOCUS</h3>
+      <p>
+        Thunderstorm dynamics, cloud microphysics, atmospheric electricity,
+        and radar remote sensing.
+      </p>
+
+      <div class="cv-sidebar-divider"></div>
+
+      <h3>CONTACT</h3>
+      <p><a href="mailto:zch@cuit.edu.cn">zch@cuit.edu.cn</a></p>
+      <p><a href="https://orcid.org/0000-0001-6307-8647" target="_blank" rel="noopener">ORCID: 0000-0001-6307-8647</a></p>
+
+      <div class="cv-sidebar-divider"></div>
+
+      <h3>INSTITUTION</h3>
+      <p>Chengdu University of Information Technology</p>
+    </aside>
+
+    <main class="cv-main">
+
+      <section class="cv-main-section">
+        <div class="cv-section-kicker">01 / PROFESSIONAL EXPERIENCE</div>
+        <h2>Research Appointments</h2>
+        <div class="cv-timeline">
+
+          <article class="cv-timeline-item">
+            <div class="cv-timeline-date">AUGUST 2025 – AUGUST 2027</div>
+            <h3>Postdoctoral Researcher</h3>
+            <p>University of Helsinki, Finland</p>
+          </article>
+
+          <article class="cv-timeline-item">
+            <div class="cv-timeline-date">DECEMBER 2023 – PRESENT</div>
+            <h3>Associate Professor</h3>
+            <p>School of Atmospheric Sciences, Chengdu University of Information Technology, China</p>
+          </article>
+
+          <article class="cv-timeline-item">
+            <div class="cv-timeline-date">DECEMBER 2022 – AUGUST 2027</div>
+            <h3>Postdoctoral Researcher</h3>
+            <p>Fudan University, China</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="cv-main-section">
+        <div class="cv-section-kicker">02 / ACADEMIC BACKGROUND</div>
+        <h2>Education</h2>
+        <div class="cv-timeline">
+          <article class="cv-timeline-item">
+            <div class="cv-timeline-date">SEPTEMBER 2019 – JUNE 2022</div>
+            <h3>Ph.D. in Atmospheric Science</h3>
+            <p>Fudan University, China</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cv-main-section">
+        <div class="cv-section-kicker">03 / RECOGNITION</div>
+        <h2>Selected Honors</h2>
+        <div class="cv-honors">
+          <div class="cv-honor">
+            <div class="cv-honor-year">2022</div>
+            <p>Outstanding Graduate of Shanghai</p>
+          </div>
+          <div class="cv-honor">
+            <div class="cv-honor-year">2021</div>
+            <p>National Scholarship for Doctoral Students, Fudan University</p>
+          </div>
+          <div class="cv-honor">
+            <div class="cv-honor-year">2020</div>
+            <p>National Scholarship for Doctoral Students, Fudan University</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cv-main-section">
+        <div class="cv-section-kicker">04 / TECHNICAL EXPERTISE</div>
+        <h2>Research Methods</h2>
+        <div class="cv-methods">
+          <div class="cv-method">Polarimetric Radar Analysis</div>
+          <div class="cv-method">Rapid-Update Phased-Array Radar Observations</div>
+          <div class="cv-method">Joint Radar–Lightning Analysis</div>
+          <div class="cv-method">Hydrometeor Identification</div>
+          <div class="cv-method">Three-Dimensional Polarimetric Column Characterization</div>
+          <div class="cv-method">MATLAB-Based Scientific Data Analysis and Visualization</div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <section class="cv-contact">
+    <div class="cv-section-kicker">ACADEMIC INQUIRIES · COLLABORATION</div>
+    <h2>Contact</h2>
+    <p class="cv-contact-intro">
+      For academic collaboration, research discussion, and professional inquiries.
+    </p>
+    <div class="cv-contact-links">
+      <a href="mailto:zch@cuit.edu.cn">zch@cuit.edu.cn</a>
+      <a href="https://orcid.org/0000-0001-6307-8647" target="_blank" rel="noopener">ORCID Profile ↗</a>
+    </div>
+  </section>
+
+</div>
