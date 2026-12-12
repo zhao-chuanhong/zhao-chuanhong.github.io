@@ -367,8 +367,8 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-methods {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 260px));
-  gap: 8px 10px;
+  grid-template-columns: repeat(3, minmax(0, 300px));
+  gap: 12px 14px;
   align-items: stretch;
   justify-content: start;
 }
@@ -376,15 +376,29 @@ body:has(.cv-hero) .cv-hero {
 .cv-method {
   box-sizing: border-box;
   width: 100%;
-  height: 60px;
+  height: 68px;
   display: flex;
   align-items: center;
-  padding: 7px 10px;
+  padding: 9px 14px;
   background: #F0F5F8;
   border-left: 2px solid #1683B8;
   color: #40566A;
-  font-size: 14px;
-  line-height: 1.4;
+  font-size: 15.5px;
+  line-height: 1.45;
+}
+
+.cv-method span {
+  display: inline-block;
+  transform-origin: left center;
+  transition: transform 0.2s ease, color 0.2s ease, font-weight 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cv-method:hover span {
+    transform: scale(1.08);
+    color: #123B60;
+    font-weight: 600;
+  }
 }
 
 .cv-contact {
@@ -649,12 +663,12 @@ body:has(.cv-hero) .cv-hero {
         <div class="cv-section-kicker">05 / TECHNICAL EXPERTISE</div>
         <h2>Research Methods</h2>
         <div class="cv-methods">
-          <div class="cv-method">Polarimetric Radar Analysis</div>
-          <div class="cv-method">Rapid-Update Phased-Array Radar Observations</div>
-          <div class="cv-method">Joint Radar–Lightning Analysis</div>
-          <div class="cv-method">Hydrometeor Identification</div>
-          <div class="cv-method">Three-Dimensional Polarimetric Column Characterization</div>
-          <div class="cv-method">MATLAB-Based Scientific Data Analysis and Visualization</div>
+          <div class="cv-method"><span>Polarimetric Radar Analysis</span></div>
+          <div class="cv-method"><span>Rapid-Update Phased-Array Radar Observations</span></div>
+          <div class="cv-method"><span>Joint Radar–Lightning Analysis</span></div>
+          <div class="cv-method"><span>Hydrometeor Identification</span></div>
+          <div class="cv-method"><span>Three-Dimensional Polarimetric Column Characterization</span></div>
+          <div class="cv-method"><span>MATLAB-Based Scientific Data Analysis and Visualization</span></div>
         </div>
       </section>
 
