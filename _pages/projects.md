@@ -101,39 +101,6 @@ body:has(.projects-hero) .projects-hero {
   margin: 0;
 }
 
-.projects-overview {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-  max-width: 760px;
-  margin: 0 auto 76px;
-  clear: both;
-}
-
-.projects-stat {
-  min-width: 0;
-  padding: 23px 25px;
-  background: #F0F5F8;
-  border-left: 3px solid #1683B8;
-}
-
-.projects-stat strong {
-  display: block;
-  color: #123B60;
-  font-size: 30px;
-  line-height: 1.2;
-  margin-bottom: 7px;
-}
-
-.projects-stat span {
-  display: block;
-  color: #627589;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  line-height: 1.6;
-}
-
 .projects-section {
   margin: 0 0 68px;
 }
@@ -356,17 +323,6 @@ body:has(.projects-hero) .projects-hero {
       understanding the links between storm structure, lightning, and precipitation.
     </p>
   </section>
-
-  <div class="projects-overview">
-    <div class="projects-stat">
-      <strong>01</strong>
-      <span>ONGOING PROJECT</span>
-    </div>
-    <div class="projects-stat">
-      <strong>02</strong>
-      <span>COMPLETED PROJECTS</span>
-    </div>
-  </div>
 
   <section class="projects-section">
     <div class="projects-section-kicker">01 / PRINCIPAL INVESTIGATOR</div>
