@@ -182,11 +182,9 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-timeline-item {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(175px, 0.42fr) minmax(0, 1fr);
-  column-gap: 28px;
-  align-items: baseline;
-  padding: 0 0 29px;
+  display: block;
+  width: 100%;
+  padding: 0 0 32px;
 }
 
 .cv-timeline-item:last-child { padding-bottom: 0; }
@@ -209,21 +207,21 @@ body:has(.cv-hero) .cv-hero {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.2px;
-  margin-bottom: 0;
+  margin-bottom: 8px;
 }
 
 .cv-timeline-item h3 {
   color: #123B60;
-  font-size: 18px;
-  line-height: 1.45;
+  font-size: 20px;
+  line-height: 1.5;
   font-weight: 700;
   margin: 0 0 5px;
 }
 
 .cv-timeline-item p {
   color: #60758A;
-  font-size: 14px;
-  line-height: 1.8;
+  font-size: 15px;
+  line-height: 1.9;
   margin: 0;
 }
 
@@ -319,8 +317,7 @@ body:has(.cv-hero) .cv-hero {
   }
   .cv-sidebar { position: static; }
   .cv-timeline-item {
-    grid-template-columns: minmax(145px, 0.4fr) minmax(0, 1fr);
-    column-gap: 20px;
+    display: block;
   }
 }
 
