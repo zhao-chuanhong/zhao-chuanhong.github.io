@@ -277,12 +277,16 @@ body:has(.cv-hero) .cv-hero {
 .cv-methods {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
+  gap: 10px 16px;
+  align-items: start;
+  justify-items: start;
 }
 
 .cv-method {
-  min-height: 54px;
-  display: flex;
+  min-height: 0;
+  width: fit-content;
+  max-width: 100%;
+  display: inline-flex;
   align-items: center;
   padding: 8px 10px;
   background: #F0F5F8;
