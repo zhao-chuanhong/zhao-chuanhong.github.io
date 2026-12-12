@@ -273,10 +273,6 @@ body:has(.projects-hero) .projects-hero {
     padding: 48px 28px;
     margin-bottom: 55px;
   }
-  .projects-overview {
-    grid-template-columns: 1fr;
-    margin-bottom: 58px;
-  }
   .project-meta {
     grid-template-columns: 1fr 1fr;
   }
