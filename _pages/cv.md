@@ -284,9 +284,9 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-method {
   min-height: 0;
-  width: fit-content;
-  max-width: 100%;
-  display: inline-flex;
+  width: 100%;
+  max-width: 260px;
+  display: flex;
   align-items: center;
   padding: 8px 10px;
   background: #F0F5F8;
