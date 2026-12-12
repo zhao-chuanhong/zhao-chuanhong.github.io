@@ -174,6 +174,17 @@ body:has(.cv-hero) .cv-hero {
   margin: 0 0 57px;
 }
 
+.cv-top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(240px, 0.85fr);
+  gap: clamp(28px, 3vw, 46px);
+  align-items: start;
+}
+
+.cv-top-grid .cv-main-section {
+  min-width: 0;
+}
+
 .cv-main-section h2 {
   color: #123B60;
   font-size: 29px;
@@ -327,6 +338,10 @@ body:has(.cv-hero) .cv-hero {
     margin-left: 0;
     margin-right: 0;
   }
+  .cv-top-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
   .cv-methods {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -400,6 +415,8 @@ body:has(.cv-hero) .cv-hero {
 
     <main class="cv-main">
 
+      <div class="cv-top-grid">
+
       <section class="cv-main-section">
         <div class="cv-section-kicker">01 / PROFESSIONAL EXPERIENCE</div>
         <h2>Research Appointments</h2>
@@ -437,6 +454,8 @@ body:has(.cv-hero) .cv-hero {
           </article>
         </div>
       </section>
+
+      </div>
 
       <section class="cv-main-section">
         <div class="cv-section-kicker">03 / RECOGNITION</div>
