@@ -247,6 +247,65 @@ body:has(.cv-hero) .cv-hero {
   margin: 0;
 }
 
+
+.cv-publications {
+  display: grid;
+  gap: 25px;
+  max-width: 100%;
+}
+
+.cv-publication {
+  padding: 0 0 22px;
+  border-bottom: 1px solid #D7E2EA;
+}
+
+.cv-publication:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.cv-publication h3 {
+  color: #123B60;
+  font-size: 17px;
+  line-height: 1.65;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.cv-publication-authors,
+.cv-publication-details,
+.cv-publication-corresponding {
+  color: #52677A;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0 0 6px;
+}
+
+.cv-publication-authors strong {
+  color: #123B60;
+  font-weight: 700;
+}
+
+.cv-publication-details em {
+  color: #40566A;
+}
+
+.cv-publication a {
+  color: #167BA8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cv-publication a:hover {
+  text-decoration: underline;
+}
+
+.cv-publication-corresponding {
+  color: #718497;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
 .cv-honors {
   width: 82%;
   border-top: none;
@@ -470,7 +529,39 @@ body:has(.cv-hero) .cv-hero {
       </div>
 
       <section class="cv-main-section">
-        <div class="cv-section-kicker">03 / RECOGNITION</div>
+        <div class="cv-section-kicker">03 / RESEARCH CONTRIBUTIONS</div>
+        <h2>Selected Publications</h2>
+        <div class="cv-publications">
+
+          <article class="cv-publication">
+            <h3>Physical Interpretation and Implications of Convective Impulses in Thunderstorms Based on Lightning and Polarimetric Radar Observations</h3>
+            <p class="cv-publication-authors">
+              <strong>Chuanhong Zhao</strong>, Yijun Zhang, Dong Zheng, Liangtao Xu, and Wen Yao (2026).
+            </p>
+            <p class="cv-publication-details">
+              <em>Atmospheric Chemistry and Physics</em>, <strong>26</strong>, 11091–11110.
+              <a href="https://doi.org/10.5194/acp-26-11091-2026" target="_blank" rel="noopener">Article ↗</a>
+            </p>
+            <p class="cv-publication-corresponding">Corresponding authors: Chuanhong Zhao and Yijun Zhang.</p>
+          </article>
+
+          <article class="cv-publication">
+            <h3>Technical note: On the ice microphysics of isolated thunderstorms and non-thunderstorms in southern China – a radar polarimetric perspective</h3>
+            <p class="cv-publication-authors">
+              <strong>Chuanhong Zhao</strong>, Yijun Zhang, Dong Zheng, Haoran Li, Sai Du, Xueyan Peng, Xiantong Liu, Pengguo Zhao, Jiafeng Zheng, and Juan Shi (2024).
+            </p>
+            <p class="cv-publication-details">
+              <em>Atmospheric Chemistry and Physics</em>, <strong>24</strong>, 11637–11651.
+              <a href="https://doi.org/10.5194/acp-24-11637-2024" target="_blank" rel="noopener">Article ↗</a>
+            </p>
+            <p class="cv-publication-corresponding">Corresponding authors: Chuanhong Zhao and Yijun Zhang.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="cv-main-section">
+        <div class="cv-section-kicker">04 / RECOGNITION</div>
         <h2>Selected Honors</h2>
         <div class="cv-honors">
           <div class="cv-honor">
@@ -489,7 +580,7 @@ body:has(.cv-hero) .cv-hero {
       </section>
 
       <section class="cv-main-section">
-        <div class="cv-section-kicker">04 / TECHNICAL EXPERTISE</div>
+        <div class="cv-section-kicker">05 / TECHNICAL EXPERTISE</div>
         <h2>Research Methods</h2>
         <div class="cv-methods">
           <div class="cv-method">Polarimetric Radar Analysis</div>
