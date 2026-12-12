@@ -571,6 +571,8 @@ body:has(.cv-hero) .cv-hero {
         </div>
       </section>
 
+      <div class="cv-academic-column">
+
       <section class="cv-main-section">
         <div class="cv-section-kicker">02 / ACADEMIC BACKGROUND</div>
         <h2>Education</h2>
@@ -582,6 +584,26 @@ body:has(.cv-hero) .cv-hero {
           </article>
         </div>
       </section>
+
+      <section class="cv-main-section">
+        <div class="cv-section-kicker">05 / RECOGNITION</div>
+        <h2>Selected Honors</h2>
+        <div class="cv-honors">
+          <div class="cv-honor">
+            <div class="cv-honor-year">2022</div>
+            <p>Outstanding Graduate of Shanghai</p>
+          </div>
+          <div class="cv-honor">
+            <div class="cv-honor-year">2021</div>
+            <p>National Scholarship for Doctoral Students, Fudan University</p>
+          </div>
+          <div class="cv-honor">
+            <div class="cv-honor-year">2020</div>
+            <p>National Scholarship for Doctoral Students, Fudan University</p>
+          </div>
+        </div>
+      </section>
+      </div>
 
       </div>
 
@@ -638,25 +660,6 @@ body:has(.cv-hero) .cv-hero {
 
     </main>
   </div>
-
-      <section class="cv-main-section">
-        <div class="cv-section-kicker">05 / RECOGNITION</div>
-        <h2>Selected Honors</h2>
-        <div class="cv-honors">
-          <div class="cv-honor">
-            <div class="cv-honor-year">2022</div>
-            <p>Outstanding Graduate of Shanghai</p>
-          </div>
-          <div class="cv-honor">
-            <div class="cv-honor-year">2021</div>
-            <p>National Scholarship for Doctoral Students, Fudan University</p>
-          </div>
-          <div class="cv-honor">
-            <div class="cv-honor-year">2020</div>
-            <p>National Scholarship for Doctoral Students, Fudan University</p>
-          </div>
-        </div>
-      </section>
 
   <section class="cv-contact">
     <div class="cv-section-kicker">ACADEMIC INQUIRIES · COLLABORATION</div>
