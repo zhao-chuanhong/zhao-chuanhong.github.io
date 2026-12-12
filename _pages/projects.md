@@ -103,9 +103,10 @@ body:has(.projects-hero) .projects-hero {
 
 .projects-overview {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin: 0 0 76px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 760px;
+  margin: 0 auto 76px;
   clear: both;
 }
 
@@ -357,10 +358,6 @@ body:has(.projects-hero) .projects-hero {
   </section>
 
   <div class="projects-overview">
-    <div class="projects-stat">
-      <strong>03</strong>
-      <span>PI-LED PROJECTS</span>
-    </div>
     <div class="projects-stat">
       <strong>01</strong>
       <span>ONGOING PROJECT</span>
