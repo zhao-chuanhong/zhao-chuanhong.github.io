@@ -185,6 +185,10 @@ body:has(.cv-hero) .cv-hero {
   min-width: 0;
 }
 
+.cv-top-grid > .cv-main-section:nth-child(2) {
+  transform: translateX(-80px);
+}
+
 .cv-main-section h2 {
   color: #123B60;
   font-size: 29px;
@@ -342,6 +346,9 @@ body:has(.cv-hero) .cv-hero {
     grid-template-columns: 1fr;
     gap: 0;
   }
+  .cv-top-grid > .cv-main-section:nth-child(2) {
+    transform: none;
+  }
   .cv-methods {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -431,7 +438,7 @@ body:has(.cv-hero) .cv-hero {
           <article class="cv-timeline-item">
             <div class="cv-timeline-date">DECEMBER 2023 – PRESENT</div>
             <h3>Associate Professor</h3>
-            <p>School of Atmospheric Sciences, Chengdu University of Information Technology, China</p>
+            <p>School of Atmospheric Sciences<br>Chengdu University of Information Technology, China</p>
           </article>
 
           <article class="cv-timeline-item">
