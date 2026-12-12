@@ -250,13 +250,20 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-publications {
   display: grid;
-  gap: 25px;
+  gap: 0;
   max-width: 100%;
 }
 
 .cv-publication {
-  padding: 0 0 22px;
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr);
+  column-gap: 22px;
+  padding: 25px 0 27px;
   border-bottom: 1px solid #D7E2EA;
+}
+
+.cv-publication:first-child {
+  padding-top: 2px;
 }
 
 .cv-publication:last-child {
@@ -264,21 +271,33 @@ body:has(.cv-hero) .cv-hero {
   border-bottom: none;
 }
 
+.cv-publication-year {
+  color: #1683B8;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  line-height: 1.5;
+  padding-top: 1px;
+}
+
+.cv-publication-content {
+  min-width: 0;
+}
+
 .cv-publication h3 {
   color: #123B60;
-  font-size: 17px;
-  line-height: 1.65;
+  font-size: 18px;
+  line-height: 1.55;
   font-weight: 700;
-  margin: 0 0 10px;
+  margin: 0 0 11px;
 }
 
 .cv-publication-authors,
-.cv-publication-details,
-.cv-publication-corresponding {
+.cv-publication-details {
   color: #52677A;
   font-size: 14px;
   line-height: 1.85;
-  margin: 0 0 6px;
+  margin: 0 0 5px;
 }
 
 .cv-publication-authors strong {
@@ -293,7 +312,9 @@ body:has(.cv-hero) .cv-hero {
 .cv-publication a {
   color: #167BA8;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 700;
+  margin-left: 7px;
+  white-space: nowrap;
 }
 
 .cv-publication a:hover {
@@ -302,8 +323,19 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-publication-corresponding {
   color: #718497;
-  font-size: 13px;
-  margin-top: 5px;
+  font-size: 12px;
+  line-height: 1.7;
+  letter-spacing: .1px;
+  margin: 7px 0 0;
+}
+
+.cv-publication-corresponding span {
+  color: #52677A;
+  font-weight: 700;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  font-size: 10px;
+  margin-right: 7px;
 }
 
 .cv-honors {
@@ -438,6 +470,18 @@ body:has(.cv-hero) .cv-hero {
   .cv-timeline-date { margin-bottom: 7px; }
   .cv-methods { grid-template-columns: 1fr; }
   .cv-contact { padding: 30px 24px; }
+  .cv-publication {
+    grid-template-columns: 1fr;
+    row-gap: 5px;
+    padding: 21px 0 23px;
+  }
+  .cv-publication:first-child { padding-top: 0; }
+  .cv-publication-year {
+    font-size: 15px;
+    letter-spacing: 1px;
+  }
+  .cv-publication h3 { font-size: 17px; }
+  .cv-publication a { margin-left: 3px; }
   .cv-honor { grid-template-columns: 43px minmax(0, 1fr); }
 }
 </style>
@@ -534,27 +578,33 @@ body:has(.cv-hero) .cv-hero {
         <div class="cv-publications">
 
           <article class="cv-publication">
-            <h3>Physical Interpretation and Implications of Convective Impulses in Thunderstorms Based on Lightning and Polarimetric Radar Observations</h3>
-            <p class="cv-publication-authors">
-              <strong>Chuanhong Zhao</strong>, Yijun Zhang, Dong Zheng, Liangtao Xu, and Wen Yao (2026).
-            </p>
-            <p class="cv-publication-details">
-              <em>Atmospheric Chemistry and Physics</em>, <strong>26</strong>, 11091–11110.
-              <a href="https://doi.org/10.5194/acp-26-11091-2026" target="_blank" rel="noopener">Article ↗</a>
-            </p>
-            <p class="cv-publication-corresponding">Corresponding authors: Chuanhong Zhao and Yijun Zhang.</p>
+            <div class="cv-publication-year">2026</div>
+            <div class="cv-publication-content">
+              <h3>Physical Interpretation and Implications of Convective Impulses in Thunderstorms Based on Lightning and Polarimetric Radar Observations</h3>
+              <p class="cv-publication-authors">
+                <strong>Chuanhong Zhao</strong>, Yijun Zhang, Dong Zheng, Liangtao Xu, and Wen Yao.
+              </p>
+              <p class="cv-publication-details">
+                <em>Atmospheric Chemistry and Physics</em>, <strong>26</strong>, 11091–11110.
+                <a href="https://doi.org/10.5194/acp-26-11091-2026" target="_blank" rel="noopener">Article ↗</a>
+              </p>
+              <p class="cv-publication-corresponding"><span>Corresponding authors</span>Chuanhong Zhao and Yijun Zhang</p>
+            </div>
           </article>
 
           <article class="cv-publication">
-            <h3>Technical note: On the ice microphysics of isolated thunderstorms and non-thunderstorms in southern China – a radar polarimetric perspective</h3>
-            <p class="cv-publication-authors">
-              <strong>Chuanhong Zhao</strong>, Yijun Zhang, Dong Zheng, Haoran Li, Sai Du, Xueyan Peng, Xiantong Liu, Pengguo Zhao, Jiafeng Zheng, and Juan Shi (2024).
-            </p>
-            <p class="cv-publication-details">
-              <em>Atmospheric Chemistry and Physics</em>, <strong>24</strong>, 11637–11651.
-              <a href="https://doi.org/10.5194/acp-24-11637-2024" target="_blank" rel="noopener">Article ↗</a>
-            </p>
-            <p class="cv-publication-corresponding">Corresponding authors: Chuanhong Zhao and Yijun Zhang.</p>
+            <div class="cv-publication-year">2024</div>
+            <div class="cv-publication-content">
+              <h3>Technical note: On the ice microphysics of isolated thunderstorms and non-thunderstorms in southern China – a radar polarimetric perspective</h3>
+              <p class="cv-publication-authors">
+                <strong>Chuanhong Zhao</strong>, Yijun Zhang, Dong Zheng, Haoran Li, Sai Du, Xueyan Peng, Xiantong Liu, Pengguo Zhao, Jiafeng Zheng, and Juan Shi.
+              </p>
+              <p class="cv-publication-details">
+                <em>Atmospheric Chemistry and Physics</em>, <strong>24</strong>, 11637–11651.
+                <a href="https://doi.org/10.5194/acp-24-11637-2024" target="_blank" rel="noopener">Article ↗</a>
+              </p>
+              <p class="cv-publication-corresponding"><span>Corresponding authors</span>Chuanhong Zhao and Yijun Zhang</p>
+            </div>
           </article>
 
         </div>
