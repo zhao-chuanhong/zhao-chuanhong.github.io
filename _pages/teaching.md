@@ -197,6 +197,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   text-align: center;
   padding: 0;
   border-left: 0;
+  transform: translateX(-80px);
 }
 .outreach-qr img {
   display: block;
@@ -219,49 +220,6 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   margin-top: 3px;
 }
 
-.selected-topics { margin-top: 52px; }
-.selected-topics-heading {
-  display: flex;
-  align-items: baseline;
-  gap: 18px;
-  margin-bottom: 15px;
-}
-.selected-topics-heading .subsection-label { margin: 0; }
-.selected-topics-heading h3 {
-  color: #123B60;
-  font-size: 21px;
-  font-weight: 700;
-  margin: 0;
-}
-.topic-list { border-top: 1px solid #D8E5ED; }
-.topic-item {
-  display: grid;
-  grid-template-columns: 185px minmax(0, 1fr);
-  gap: 28px;
-  padding: 23px 0 25px;
-  border-bottom: 1px solid #D8E5ED;
-}
-.topic-category {
-  color: #1683B8;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.8px;
-  line-height: 1.7;
-  padding-top: 4px;
-}
-.topic-item h4 {
-  color: #123B60;
-  font-size: 19px;
-  line-height: 1.5;
-  font-weight: 700;
-  margin: 0 0 7px;
-}
-.topic-item p {
-  color: #60758A;
-  font-size: 14px;
-  line-height: 1.8;
-  margin: 0;
-}
 
 @media (max-width: 850px) {
   .teaching-page { padding-left: 30px; padding-right: 30px; }
@@ -269,6 +227,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .teaching-hero::after { right: -70px; opacity: .5; }
   .teaching-content-grid { grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr); gap: 28px; }
   .outreach-intro { grid-template-columns: minmax(0, 1fr) minmax(210px, .8fr); gap: 28px; }
+  .outreach-qr { transform: none; }
   .outreach-qr img { width: 118px; height: 118px; }
   .topic-item { grid-template-columns: 150px minmax(0, 1fr); gap: 20px; }
 }
@@ -287,6 +246,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .outreach-intro { grid-template-columns: 1fr; gap: 28px; }
   .outreach-qr {
     width: 100%;
+    transform: none;
     display: flex;
     align-items: center;
     justify-content: flex-start;
@@ -392,37 +352,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
       </aside>
     </div>
 
-    <div class="selected-topics">
-      <div class="selected-topics-heading">
-        <div class="subsection-label">FEATURED CONTENT</div>
-        <h3>Selected Topics</h3>
-      </div>
-      <div class="topic-list">
 
-        <article class="topic-item">
-          <div class="topic-category">CLASSIC REREADING</div>
-          <div>
-            <h4>Revisiting Williams (1989): The Tripole Charge Structure</h4>
-            <p>
-              How observations and ice-phase microphysics helped shape the
-              conceptual understanding of thunderstorm charge structures.
-            </p>
-          </div>
-        </article>
-
-        <article class="topic-item">
-          <div class="topic-category">THUNDERSTORM PHYSICS</div>
-          <div>
-            <h4>Why Do Thunderstorms Develop in Three Stages?</h4>
-            <p>
-              An introduction to the stages of thunderstorm development and the
-              physical processes that characterize each stage.
-            </p>
-          </div>
-        </article>
-
-      </div>
-    </div>
   </section>
 
 </div>
