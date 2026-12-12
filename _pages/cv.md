@@ -176,13 +176,17 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-top-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr);
-  gap: 32px;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 1fr);
+  gap: clamp(28px, 3vw, 46px);
   align-items: start;
 }
 
 .cv-top-grid .cv-main-section {
   min-width: 0;
+}
+
+.cv-top-grid > .cv-main-section:nth-child(2) {
+  transform: translateX(-140px);
 }
 
 .cv-main-section h2 {
@@ -346,6 +350,9 @@ body:has(.cv-hero) .cv-hero {
   .cv-top-grid {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+  .cv-top-grid > .cv-main-section:nth-child(2) {
+    transform: none;
   }
    .cv-methods {
     grid-template-columns: repeat(2, minmax(0, 260px));
