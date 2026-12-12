@@ -184,8 +184,10 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
 }
 
 .outreach-section {
-  padding-top: 58px;
-  border-top: 1px solid #C9DCE8;
+  padding: 42px clamp(24px, 3vw, 44px) 46px;
+  background: #F1F7FA;
+  border-top: 0;
+  border-radius: 6px;
 }
 .outreach-intro {
   display: grid;
@@ -259,7 +261,7 @@ body:has(.teaching-hero) .teaching-hero { margin-top: -32px !important; }
   .teaching-statement { line-height: 1.9; }
   .course-list { grid-template-columns: 1fr; }
   .course-list li { min-height: 51px; }
-  .outreach-section { padding-top: 42px; }
+  .outreach-section { padding: 30px 20px 34px; }
   .outreach-intro { grid-template-columns: 1fr; gap: 28px; }
   .outreach-qr {
     width: 100%;
