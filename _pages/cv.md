@@ -185,7 +185,7 @@ body:has(.cv-hero) .cv-hero {
   min-width: 0;
 }
 
-.cv-top-grid > .cv-main-section:nth-child(2) {
+.cv-top-grid > .cv-academic-column {
   transform: translateX(-140px);
 }
 
@@ -451,7 +451,7 @@ body:has(.cv-hero) .cv-hero {
     grid-template-columns: 1fr;
     gap: 0;
   }
-  .cv-top-grid > .cv-main-section:nth-child(2) {
+  .cv-top-grid > .cv-academic-column {
     transform: none;
   }
    .cv-methods {
