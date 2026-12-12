@@ -586,7 +586,7 @@ body:has(.cv-hero) .cv-hero {
       </section>
 
       <section class="cv-main-section">
-        <div class="cv-section-kicker">05 / RECOGNITION</div>
+        <div class="cv-section-kicker">03 / RECOGNITION</div>
         <h2>Selected Honors</h2>
         <div class="cv-honors">
           <div class="cv-honor">
@@ -608,7 +608,7 @@ body:has(.cv-hero) .cv-hero {
       </div>
 
       <section class="cv-main-section">
-        <div class="cv-section-kicker">03 / RESEARCH CONTRIBUTIONS</div>
+        <div class="cv-section-kicker">04 / RESEARCH CONTRIBUTIONS</div>
         <h2>Selected Publications</h2>
         <div class="cv-publications">
 
@@ -646,7 +646,7 @@ body:has(.cv-hero) .cv-hero {
       </section>
 
       <section class="cv-main-section">
-        <div class="cv-section-kicker">04 / TECHNICAL EXPERTISE</div>
+        <div class="cv-section-kicker">05 / TECHNICAL EXPERTISE</div>
         <h2>Research Methods</h2>
         <div class="cv-methods">
           <div class="cv-method">Polarimetric Radar Analysis</div>
