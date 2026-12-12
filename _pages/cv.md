@@ -165,8 +165,8 @@ body:has(.cv-hero) .cv-hero {
 
 .cv-main {
   width: calc(100% + 64px);
-  margin-left: 32px;
-  margin-right: -64px;
+  margin-left: 56px;
+  margin-right: -88px;
   min-width: 0;
 }
 
